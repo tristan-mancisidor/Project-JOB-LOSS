@@ -56,7 +56,8 @@ and logged. `evidence` describes the whole document, not each sentence in it.
   `list_fields`, `corpus_stats`.
 - `LOG.md`: one row for each monthly report.
 - `check_privacy.py`, `.githooks/`, `setup.sh`: the privacy check on each commit.
-- `README.md`: names the newest verdict and links to its report. Update both each month.
+- `README.md`: the newest verdict, and the "Read the reports" table with one row for each
+  report, newest first. Update both each month. Never remove an old row.
 - `corpus/`: our notes and reports. `synthesis/by_field/`: summaries. `sources/registry.json`:
   the list of documents. Scripts write all three. Do not edit them by hand.
 
@@ -132,8 +133,9 @@ A scheduled task runs it on the 12th of each month, 7:07 PM Pacific. First run
    clock is UTC, so it is already the 13th there.
 6. Write the report with a metadata block, in a temporary folder. Load it with
    `add_local.py`. `corpus/` is then its only home. Do not upload it anywhere.
-7. Add one row to `LOG.md`. Run the tests, `add_local.py --verify` and the privacy
-   check. Commit, but do not push yet.
+7. Add one row to `LOG.md`. In `README.md`, add one row at the top of the "Read the
+   reports" table and change the "Newest verdict" line. Run the tests,
+   `add_local.py --verify` and the privacy check. Commit, but do not push yet.
 8. **Show the draft to the maintainer and wait for a yes.** This repo is public, so
    nothing from the run is pushed before that yes: no report, no notes, no numbers.
    Then push to main.
