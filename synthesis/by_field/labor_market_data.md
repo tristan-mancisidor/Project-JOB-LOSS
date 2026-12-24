@@ -1,0 +1,56 @@
+# Labor Market Data
+
+## Young workers' employment drops in occupations with high AI exposure (Dallas Fed), notes
+**Processed:** 2026-12-24
+
+The Dallas Fed finds a small effect. The share of jobs held by people aged 20 to 24 in work most open to AI fell from 16.4% to 15.5%. This can explain at most 0.1 point of US unemployment. New job seekers are hit, not people who have a job.
+
+**Key Concepts:** Dallas Fed, Tyler Atkinson, Shane Yamco, young workers, job entrants
+
+---
+
+## What is really happening with jobs? Separating AI hype from reality (Stanford SIEPR), notes
+**Processed:** 2026-12-24
+
+Stanford economists find that unemployment rose as much in jobs least open to AI as in jobs most open to it. So the effect of AI on total employment is likely small. For new graduates the evidence is not settled.
+
+**Key Concepts:** Neale Mahoney, Erika McEntarfer, Karsen Wahal, SIEPR, unemployment by exposure
+
+---
+
+## Job Finding and Unemployment in the Age of AI (Cleveland Fed), notes
+**Processed:** 2026-12-24
+
+The Cleveland Fed finds that unemployment rose about 1 percentage point more in the jobs most open to AI than in the least open. People there take longer to find work. They do not lose jobs more often. The gap is largest for ages 23 to 30.
+
+**Key Concepts:** Cleveland Fed, Alexander Cline, Baris Kaymak, job finding rate, unemployment, Current Population Survey
+
+---
+
+## What Comes Next? Housing Market, Inflation, Interest Rates (@financial_freedom101), notes
+**Processed:** 2026-12-24
+
+Notes on the whole video of December 22, 2026. His labor numbers match BLS. He reads them as a weak job market with high prices, but not a recession. He does not say that AI takes jobs. He does say that workers get the smallest share of output since 1947.
+
+**Key Concepts:** financial_freedom101, whiteboard, unemployment, payroll revisions, long-term unemployed, JOLTS, Fed, labor share, leading index, housing
+
+---
+
+## Weekly jobless claims and the attacks on state unemployment systems, December 2026, notes
+**Processed:** 2026-12-24
+
+New claims for unemployment pay were 181,000 in the week that ended December 19, 2026, very low. But attacks on state computer systems make the December numbers hard to trust.
+
+**Key Concepts:** initial claims, jobless claims, Department of Labor, cyberattack, state unemployment systems, estimated states
+
+---
+
+## JOB LOSS monthly pulse, December 2026
+**Processed:** 2026-12-24
+
+Verdict for December 2026: SLOW. AI closes the door for beginners more than it takes jobs from people who have one. US unemployment was 4.0% in November, but part of the fall from last year comes from people who left the job market.
+
+**Key Concepts:** monthly pulse, scoreboard, verdict, SLOW, hiring freeze, revisions, participation
+
+---
+

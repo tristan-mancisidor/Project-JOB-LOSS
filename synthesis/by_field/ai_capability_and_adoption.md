@@ -1,0 +1,56 @@
+# Ai Capability And Adoption
+
+## AI, Productivity, and the Workforce: evidence from corporate executives (Atlanta Fed), notes
+**Processed:** 2026-12-24
+
+A survey of almost 750 executives finds little sign of job loss from AI in the total numbers. Large companies expect cuts, and small ones expect small gains. Routine office jobs shrink, and skilled technical jobs grow.
+
+**Key Concepts:** Atlanta Fed, Richmond Fed, Duke, executives survey, productivity, clerical jobs
+
+---
+
+## New evidence contradicts the myth that AI is destroying jobs (ITIF), notes
+**Processed:** 2026-12-24
+
+ITIF, a policy group that supports AI, points to a study of Ramp data. Companies that use AI a lot grew their staff 10.2% in two years, and their beginner staff 12.0%. This does not prove that AI caused the growth.
+
+**Key Concepts:** ITIF, Trelysa Long, Ramp, Kharazian, high-intensity adopters, entry-level headcount
+
+---
+
+## Emad Mostaque on AI and jobs (Impact Theory with Tom Bilyeu, October 2026), notes
+**Processed:** 2026-12-24
+
+Mostaque says AI will beat people at most computer work in about two years, and robots come later. He forecasts more than 10 percent white-collar job loss by 2029. These are forecasts, not measurements.
+
+**Key Concepts:** Emad Mostaque, Tom Bilyeu, cognitive labor, white-collar job loss, 2029 forecast, basic income, robots
+
+---
+
+## How employment is changing at Anthropic (analyst notes)
+**Processed:** 2026-12-24
+
+Notes on a study by Anthropic of its own staff. Junior people fell from 27 to 9 percent of technical hires. It is one unusual company that sells AI, so it does not show what other companies do.
+
+**Key Concepts:** Anthropic, junior hiring, agents, one company
+
+---
+
+## Mercor economist Aidan Barton on AI, accountants and benchmarks, interview notes
+**Processed:** 2026-12-24
+
+Mercor says human accountants scored about 40 percent on its test tasks and that current AI models now ace them. Barton stresses that a task is not a job, and that about 90 percent of US work hours have no benchmark. Mercor sells AI training data, so it has an interest.
+
+**Key Concepts:** Mercor, Aidan Barton, APEX Accounting, benchmarks, tasks versus jobs
+
+---
+
+## Working with AI: interviews at 58 companies (Anthropic), notes
+**Processed:** 2026-12-24
+
+Anthropic interviewed people at 58 US companies that buy its AI. About two thirds hired less because of AI. Only two companies removed a full role and laid the person off. Ten companies hired more. The sample is small and not random.
+
+**Key Concepts:** Anthropic, Nathan Wilmers, Maxim Massenkoff, Peter McCrory, interviews, reduced hiring, new roles
+
+---
+

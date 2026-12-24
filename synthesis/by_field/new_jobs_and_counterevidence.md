@@ -1,0 +1,74 @@
+# New Jobs And Counterevidence
+
+## Research on AI and the labor market is still in the first inning (Brookings, Kolko), notes
+**Processed:** 2026-12-24
+
+Jed Kolko reviews the studies and calls the evidence inconclusive. Results change with the way a study measures which jobs are open to AI. Job ads in those fields started to fall in 2022, before ChatGPT.
+
+**Key Concepts:** Jed Kolko, Brookings, AI exposure measures, interest rates, job postings
+
+---
+
+## AI, Productivity, and the Workforce: evidence from corporate executives (Atlanta Fed), notes
+**Processed:** 2026-12-24
+
+A survey of almost 750 executives finds little sign of job loss from AI in the total numbers. Large companies expect cuts, and small ones expect small gains. Routine office jobs shrink, and skilled technical jobs grow.
+
+**Key Concepts:** Atlanta Fed, Richmond Fed, Duke, executives survey, productivity, clerical jobs
+
+---
+
+## New evidence contradicts the myth that AI is destroying jobs (ITIF), notes
+**Processed:** 2026-12-24
+
+ITIF, a policy group that supports AI, points to a study of Ramp data. Companies that use AI a lot grew their staff 10.2% in two years, and their beginner staff 12.0%. This does not prove that AI caused the growth.
+
+**Key Concepts:** ITIF, Trelysa Long, Ramp, Kharazian, high-intensity adopters, entry-level headcount
+
+---
+
+## Big companies hire again as AI reaches its limits (Wall Street Journal, July 2026), notes
+**Processed:** 2026-12-24
+
+In July 2026 the Wall Street Journal reported that some big companies planned to hire again. Booz Allen, Alphabet, ServiceNow and CSX were named. No numbers of jobs were given.
+
+**Key Concepts:** Wall Street Journal, rehiring, Booz Allen Hamilton, Alphabet, ServiceNow, CSX, Robert Half, Paul Osterman
+
+---
+
+## What is really happening with jobs? Separating AI hype from reality (Stanford SIEPR), notes
+**Processed:** 2026-12-24
+
+Stanford economists find that unemployment rose as much in jobs least open to AI as in jobs most open to it. So the effect of AI on total employment is likely small. For new graduates the evidence is not settled.
+
+**Key Concepts:** Neale Mahoney, Erika McEntarfer, Karsen Wahal, SIEPR, unemployment by exposure
+
+---
+
+## Working with AI: interviews at 58 companies (Anthropic), notes
+**Processed:** 2026-12-24
+
+Anthropic interviewed people at 58 US companies that buy its AI. About two thirds hired less because of AI. Only two companies removed a full role and laid the person off. Ten companies hired more. The sample is small and not random.
+
+**Key Concepts:** Anthropic, Nathan Wilmers, Maxim Massenkoff, Peter McCrory, interviews, reduced hiring, new roles
+
+---
+
+## Many of 2026's biggest stories happened at work (Revelio Labs, year in review), notes
+**Processed:** 2026-12-24
+
+Revelio Labs reviews the job market of 2026. Nearly half of the companies that blamed AI for cuts do not fit the AI story. Companies that took up AI grew more than others. Moves into beginner jobs are weak.
+
+**Key Concepts:** Revelio Labs, Miles Jennings, Ben Zweig, AI layoffs, Block, Microsoft, adopters, RPLS
+
+---
+
+## US government AI jobs hub finds no wide job loss (Fortune, December 2026), notes
+**Processed:** 2026-12-24
+
+The US government opened the SI Workforce Hub on December 16, 2026. Its first analysis finds no wide job loss from AI. It asks for a closer look at young workers and routine office jobs. It also counts about 3.7 million job ads tied to AI buildings and equipment since 2023.
+
+**Key Concepts:** SI Workforce Hub, Department of Labor, data center jobs, Bill Gates, Dario Amodei, Indeed, Fortune
+
+---
+

@@ -1,0 +1,914 @@
+{
+  "last_updated": "2026-12-24T03:53:41Z",
+  "documents": [
+    {
+      "file_id": "ac51de18-local",
+      "file_name": "Young workers' employment drops in occupations with high AI exposure (Dallas Fed), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:31Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/young-workers-employment-drops-in-occupations-with-high-ai-exposure-dallas-fed-n--ac51de18.md",
+      "synthesis_path": [
+        "synthesis/by_field/entry_level_hiring.md",
+        "synthesis/by_field/labor_market_data.md"
+      ],
+      "fields": [
+        "entry_level_hiring",
+        "labor_market_data"
+      ],
+      "summary": "The Dallas Fed finds a small effect. The share of jobs held by people aged 20 to 24 in work most open to AI fell from 16.4% to 15.5%. This can explain at most 0.1 point of US unemployment. New job seekers are hit, not people who have a job.",
+      "key_concepts": [
+        "Dallas Fed",
+        "Tyler Atkinson",
+        "Shane Yamco",
+        "young workers",
+        "job entrants"
+      ],
+      "text_key": "8e0e8e8ad1ae5191",
+      "published": "2026-01-06",
+      "source_url": "https://www.dallasfed.org/research/economics/2026/0106",
+      "source_kind": "analyst_notes",
+      "evidence": "study"
+    },
+    {
+      "file_id": "d9e91450-local",
+      "file_name": "Research on AI and the labor market is still in the first inning (Brookings, Kolko), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:31Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/research-on-ai-and-the-labor-market-is-still-in-the-first-inning-brookings-kolko--d9e91450.md",
+      "synthesis_path": [
+        "synthesis/by_field/new_jobs_and_counterevidence.md",
+        "synthesis/by_field/occupations_and_exposure.md"
+      ],
+      "fields": [
+        "new_jobs_and_counterevidence",
+        "occupations_and_exposure"
+      ],
+      "summary": "Jed Kolko reviews the studies and calls the evidence inconclusive. Results change with the way a study measures which jobs are open to AI. Job ads in those fields started to fall in 2022, before ChatGPT.",
+      "key_concepts": [
+        "Jed Kolko",
+        "Brookings",
+        "AI exposure measures",
+        "interest rates",
+        "job postings"
+      ],
+      "text_key": "2a00fc90d78fe62e",
+      "published": "2026-03-10",
+      "source_url": "https://www.brookings.edu/articles/research-on-ai-and-the-labor-market-is-still-in-the-first-inning",
+      "source_kind": "analyst_notes",
+      "evidence": "commentary"
+    },
+    {
+      "file_id": "0426fb76-local",
+      "file_name": "AI, Productivity, and the Workforce: evidence from corporate executives (Atlanta Fed), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:31Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/ai-productivity-and-the-workforce-evidence-from-corporate-executives-atlanta-fed--0426fb76.md",
+      "synthesis_path": [
+        "synthesis/by_field/new_jobs_and_counterevidence.md",
+        "synthesis/by_field/ai_capability_and_adoption.md"
+      ],
+      "fields": [
+        "new_jobs_and_counterevidence",
+        "ai_capability_and_adoption"
+      ],
+      "summary": "A survey of almost 750 executives finds little sign of job loss from AI in the total numbers. Large companies expect cuts, and small ones expect small gains. Routine office jobs shrink, and skilled technical jobs grow.",
+      "key_concepts": [
+        "Atlanta Fed",
+        "Richmond Fed",
+        "Duke",
+        "executives survey",
+        "productivity",
+        "clerical jobs"
+      ],
+      "text_key": "84e91e249b2eb203",
+      "published": "2026-03-25",
+      "source_url": "https://www.atlantafed.org/research-and-data/publications/working-papers/2026/03/25/04-artificial-intelligence-productivity-and-the-workforce-evidence-from-corporate-executives",
+      "source_kind": "analyst_notes",
+      "evidence": "study"
+    },
+    {
+      "file_id": "6244b219-local",
+      "file_name": "You're (not) Hired: AI and Early Career Hiring (Census Bureau working paper, Tucker), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:31Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/you-re-not-hired-ai-and-early-career-hiring-census-bureau-working-paper-tucker-n--6244b219.md",
+      "synthesis_path": [
+        "synthesis/by_field/entry_level_hiring.md",
+        "synthesis/by_field/occupations_and_exposure.md"
+      ],
+      "fields": [
+        "entry_level_hiring",
+        "occupations_and_exposure"
+      ],
+      "summary": "A Census Bureau economist finds about 159,000 fewer jobs for people aged 22 to 24 in the industries most open to AI, from late 2022 to mid 2025. The loss comes from less hiring, not from more firing. The author says it is too early to call this the long-run effect of AI.",
+      "key_concepts": [
+        "Lee Tucker",
+        "Census Bureau",
+        "Quarterly Workforce Indicators",
+        "159000 jobs",
+        "ages 22 to 24",
+        "hiring"
+      ],
+      "text_key": "5ecd5ff8f3baecbf",
+      "published": "2026-04",
+      "source_url": "https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-27.pdf",
+      "source_kind": "analyst_notes",
+      "evidence": "study"
+    },
+    {
+      "file_id": "06a87ddc-local",
+      "file_name": "New evidence contradicts the myth that AI is destroying jobs (ITIF), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:31Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/new-evidence-contradicts-the-myth-that-ai-is-destroying-jobs-itif-notes--06a87ddc.md",
+      "synthesis_path": [
+        "synthesis/by_field/new_jobs_and_counterevidence.md",
+        "synthesis/by_field/ai_capability_and_adoption.md"
+      ],
+      "fields": [
+        "new_jobs_and_counterevidence",
+        "ai_capability_and_adoption"
+      ],
+      "summary": "ITIF, a policy group that supports AI, points to a study of Ramp data. Companies that use AI a lot grew their staff 10.2% in two years, and their beginner staff 12.0%. This does not prove that AI caused the growth.",
+      "key_concepts": [
+        "ITIF",
+        "Trelysa Long",
+        "Ramp",
+        "Kharazian",
+        "high-intensity adopters",
+        "entry-level headcount"
+      ],
+      "text_key": "19b7be3d8bd87670",
+      "published": "2026-06-30",
+      "source_url": "https://itif.org/publications/2026/06/30/new-evidence-contradicts-myth-that-ai-is-destroying-jobs/",
+      "source_kind": "analyst_notes",
+      "evidence": "commentary"
+    },
+    {
+      "file_id": "d7e95b5e-local",
+      "file_name": "Big companies hire again as AI reaches its limits (Wall Street Journal, July 2026), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:31Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/big-companies-hire-again-as-ai-reaches-its-limits-wall-street-journal-july-2026--d7e95b5e.md",
+      "synthesis_path": [
+        "synthesis/by_field/new_jobs_and_counterevidence.md"
+      ],
+      "fields": [
+        "new_jobs_and_counterevidence"
+      ],
+      "summary": "In July 2026 the Wall Street Journal reported that some big companies planned to hire again. Booz Allen, Alphabet, ServiceNow and CSX were named. No numbers of jobs were given.",
+      "key_concepts": [
+        "Wall Street Journal",
+        "rehiring",
+        "Booz Allen Hamilton",
+        "Alphabet",
+        "ServiceNow",
+        "CSX",
+        "Robert Half",
+        "Paul Osterman"
+      ],
+      "text_key": "4c5fcd34b1d9dc09",
+      "published": "2026-07-27",
+      "source_url": "https://www.outlookbusiness.com/corporate/big-firms-ramp-up-hiring-amid-ai-job-cut-fears",
+      "source_kind": "analyst_notes",
+      "evidence": "employer_claim"
+    },
+    {
+      "file_id": "d7a8b106-local",
+      "file_name": "What is really happening with jobs? Separating AI hype from reality (Stanford SIEPR), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:31Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/what-is-really-happening-with-jobs-separating-ai-hype-from-reality-stanford-siep--d7a8b106.md",
+      "synthesis_path": [
+        "synthesis/by_field/new_jobs_and_counterevidence.md",
+        "synthesis/by_field/labor_market_data.md"
+      ],
+      "fields": [
+        "new_jobs_and_counterevidence",
+        "labor_market_data"
+      ],
+      "summary": "Stanford economists find that unemployment rose as much in jobs least open to AI as in jobs most open to it. So the effect of AI on total employment is likely small. For new graduates the evidence is not settled.",
+      "key_concepts": [
+        "Neale Mahoney",
+        "Erika McEntarfer",
+        "Karsen Wahal",
+        "SIEPR",
+        "unemployment by exposure"
+      ],
+      "text_key": "71a0b886048d57f9",
+      "published": "2026-07",
+      "source_url": "https://siepr.stanford.edu/publications/policy-brief/what-really-happening-jobs-separating-ai-hype-reality",
+      "source_kind": "analyst_notes",
+      "evidence": "study"
+    },
+    {
+      "file_id": "236d5132-local",
+      "file_name": "Graduating in the AI era is like a large recession for starting pay (Bloomberg on a Census study), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:31Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/graduating-in-the-ai-era-is-like-a-large-recession-for-starting-pay-bloomberg-on--236d5132.md",
+      "synthesis_path": [
+        "synthesis/by_field/entry_level_hiring.md"
+      ],
+      "fields": [
+        "entry_level_hiring"
+      ],
+      "summary": "Economists at the Census Bureau studied graduates whose college subjects are most open to AI. After ChatGPT came out, their chance of a first job fell 5 percentage points, and their first pay fell about 13%.",
+      "key_concepts": [
+        "Bloomberg",
+        "Census Bureau",
+        "graduates",
+        "starting pay",
+        "college majors"
+      ],
+      "text_key": "8c77fc392c37b5e9",
+      "published": "2026-09-15",
+      "source_url": "https://www.staffingindustry.com/news/global-daily-news/graduating-in-ai-era-is-like-large-recession-for-starting-pay",
+      "source_kind": "analyst_notes",
+      "evidence": "study"
+    },
+    {
+      "file_id": "e614dad0-local",
+      "file_name": "California SB 951: layoff notices must say when AI is the cause, notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:31Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/california-sb-951-layoff-notices-must-say-when-ai-is-the-cause-notes--e614dad0.md",
+      "synthesis_path": [
+        "synthesis/by_field/policy_and_law.md",
+        "synthesis/by_field/ai_layoffs.md"
+      ],
+      "fields": [
+        "policy_and_law",
+        "ai_layoffs"
+      ],
+      "summary": "From January 1, 2027, large employers in California must say in a layoff notice if AI or automation caused the layoff in whole or in large part. The state must publish a summary each quarter. This can become a better source for dial 1.",
+      "key_concepts": [
+        "California",
+        "SB 951",
+        "Cal/WARN",
+        "technology displacement",
+        "layoff notice",
+        "SB 947",
+        "EDD"
+      ],
+      "text_key": "3295e9c81eec5383",
+      "published": "2026-09-30",
+      "source_url": "https://natlawreview.com/article/california-amends-calwarn-act-require-ai-and-automation-disclosures-layoff-notices",
+      "source_kind": "analyst_notes",
+      "evidence": "commentary"
+    },
+    {
+      "file_id": "08b32cba-local",
+      "file_name": "Emad Mostaque on AI and jobs (Impact Theory with Tom Bilyeu, October 2026), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:56Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/emad-mostaque-on-ai-and-jobs-impact-theory-with-tom-bilyeu-october-2026-notes--08b32cba.md",
+      "synthesis_path": [
+        "synthesis/by_field/forecasts_and_commentary.md",
+        "synthesis/by_field/ai_capability_and_adoption.md"
+      ],
+      "fields": [
+        "forecasts_and_commentary",
+        "ai_capability_and_adoption"
+      ],
+      "summary": "Mostaque says AI will beat people at most computer work in about two years, and robots come later. He forecasts more than 10 percent white-collar job loss by 2029. These are forecasts, not measurements.",
+      "key_concepts": [
+        "Emad Mostaque",
+        "Tom Bilyeu",
+        "cognitive labor",
+        "white-collar job loss",
+        "2029 forecast",
+        "basic income",
+        "robots"
+      ],
+      "text_key": "4dcba5b4e613ced9",
+      "published": "2026-10-01",
+      "source_url": "https://www.youtube.com/watch?v=WsdcF7EEvhM",
+      "source_kind": "analyst_notes",
+      "evidence": "forecast"
+    },
+    {
+      "file_id": "0dfcad0c-local",
+      "file_name": "How employment is changing at Anthropic (analyst notes)",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:31Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/how-employment-is-changing-at-anthropic-analyst-notes--0dfcad0c.md",
+      "synthesis_path": [
+        "synthesis/by_field/entry_level_hiring.md",
+        "synthesis/by_field/ai_capability_and_adoption.md"
+      ],
+      "fields": [
+        "entry_level_hiring",
+        "ai_capability_and_adoption"
+      ],
+      "summary": "Notes on a study by Anthropic of its own staff. Junior people fell from 27 to 9 percent of technical hires. It is one unusual company that sells AI, so it does not show what other companies do.",
+      "key_concepts": [
+        "Anthropic",
+        "junior hiring",
+        "agents",
+        "one company"
+      ],
+      "text_key": "b2fb68c9cf9985df",
+      "published": "2026-10-16",
+      "source_url": "https://www.anthropic.com/research/employment-at-anthropic",
+      "source_kind": "analyst_notes",
+      "evidence": "study"
+    },
+    {
+      "file_id": "bddcd12e-local",
+      "file_name": "Mercor economist Aidan Barton on AI, accountants and benchmarks, interview notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:56Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/mercor-economist-aidan-barton-on-ai-accountants-and-benchmarks-interview-notes--bddcd12e.md",
+      "synthesis_path": [
+        "synthesis/by_field/ai_capability_and_adoption.md",
+        "synthesis/by_field/occupations_and_exposure.md"
+      ],
+      "fields": [
+        "ai_capability_and_adoption",
+        "occupations_and_exposure"
+      ],
+      "summary": "Mercor says human accountants scored about 40 percent on its test tasks and that current AI models now ace them. Barton stresses that a task is not a job, and that about 90 percent of US work hours have no benchmark. Mercor sells AI training data, so it has an interest.",
+      "key_concepts": [
+        "Mercor",
+        "Aidan Barton",
+        "APEX Accounting",
+        "benchmarks",
+        "tasks versus jobs"
+      ],
+      "text_key": "39570717cd5523d0",
+      "published": null,
+      "source_url": null,
+      "source_kind": "analyst_notes",
+      "evidence": "commentary"
+    },
+    {
+      "file_id": "e7d031cf-local",
+      "file_name": "AI-Assisted Programming and Labor Demand (Raymond, MIT, and Dillon, Microsoft Research), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:31Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/ai-assisted-programming-and-labor-demand-raymond-mit-and-dillon-microsoft-resear--e7d031cf.md",
+      "synthesis_path": [
+        "synthesis/by_field/entry_level_hiring.md",
+        "synthesis/by_field/occupations_and_exposure.md"
+      ],
+      "fields": [
+        "entry_level_hiring",
+        "occupations_and_exposure"
+      ],
+      "summary": "At 5,414 large companies, technical hiring fell about 29% per quarter after they took up an AI coding tool. Hiring of junior software engineers fell about 40%. Senior hiring and job separations did not change clearly. The range of possible values is wide and includes no fall.",
+      "key_concepts": [
+        "Lindsey Raymond",
+        "Eleanor Dillon",
+        "GitHub Copilot",
+        "junior software engineers",
+        "technical hiring",
+        "Revelio Labs"
+      ],
+      "text_key": "6f83fb0d64457651",
+      "published": "2026-11-06",
+      "source_url": "https://economics.mit.edu/sites/default/files/2026-11/AILaborDemand_06Nov2026.pdf",
+      "source_kind": "analyst_notes",
+      "evidence": "study"
+    },
+    {
+      "file_id": "ce7cc6af-local",
+      "file_name": "Job Finding and Unemployment in the Age of AI (Cleveland Fed), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:31Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/job-finding-and-unemployment-in-the-age-of-ai-cleveland-fed-notes--ce7cc6af.md",
+      "synthesis_path": [
+        "synthesis/by_field/labor_market_data.md",
+        "synthesis/by_field/occupations_and_exposure.md"
+      ],
+      "fields": [
+        "labor_market_data",
+        "occupations_and_exposure"
+      ],
+      "summary": "The Cleveland Fed finds that unemployment rose about 1 percentage point more in the jobs most open to AI than in the least open. People there take longer to find work. They do not lose jobs more often. The gap is largest for ages 23 to 30.",
+      "key_concepts": [
+        "Cleveland Fed",
+        "Alexander Cline",
+        "Baris Kaymak",
+        "job finding rate",
+        "unemployment",
+        "Current Population Survey"
+      ],
+      "text_key": "cb80628002a51c34",
+      "published": "2026-11-09",
+      "source_url": "https://www.clevelandfed.org/publications/economic-commentary/2026/ec-202626-job-finding-and-unemployment-in-the-age-of-ai",
+      "source_kind": "analyst_notes",
+      "evidence": "study"
+    },
+    {
+      "file_id": "c9362f7b-local",
+      "file_name": "Working with AI: interviews at 58 companies (Anthropic), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:31Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/working-with-ai-interviews-at-58-companies-anthropic-notes--c9362f7b.md",
+      "synthesis_path": [
+        "synthesis/by_field/ai_layoffs.md",
+        "synthesis/by_field/new_jobs_and_counterevidence.md",
+        "synthesis/by_field/ai_capability_and_adoption.md"
+      ],
+      "fields": [
+        "ai_layoffs",
+        "new_jobs_and_counterevidence",
+        "ai_capability_and_adoption"
+      ],
+      "summary": "Anthropic interviewed people at 58 US companies that buy its AI. About two thirds hired less because of AI. Only two companies removed a full role and laid the person off. Ten companies hired more. The sample is small and not random.",
+      "key_concepts": [
+        "Anthropic",
+        "Nathan Wilmers",
+        "Maxim Massenkoff",
+        "Peter McCrory",
+        "interviews",
+        "reduced hiring",
+        "new roles"
+      ],
+      "text_key": "6d3f7d07d8f38766",
+      "published": "2026-11-23",
+      "source_url": "https://www.anthropic.com/research/working-with-ai",
+      "source_kind": "analyst_notes",
+      "evidence": "study"
+    },
+    {
+      "file_id": "85d51acf-local",
+      "file_name": "Why It Feels Impossible to Get Your First Job Now (Stratagem), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:56Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/why-it-feels-impossible-to-get-your-first-job-now-stratagem-notes--85d51acf.md",
+      "synthesis_path": [
+        "synthesis/by_field/entry_level_hiring.md",
+        "synthesis/by_field/forecasts_and_commentary.md"
+      ],
+      "fields": [
+        "entry_level_hiring",
+        "forecasts_and_commentary"
+      ],
+      "summary": "A finance student argues that companies stopped paying to train juniors because AI does the practice work. He also gives the other side: IBM and McKinsey hiring plans, rates, and over-hiring. His numbers are second-hand and are not checked here.",
+      "key_concepts": [
+        "Stratagem",
+        "entry-level jobs",
+        "junior bankers",
+        "Project Mercury",
+        "PwC",
+        "290 applications per hire",
+        "IBM",
+        "referrals"
+      ],
+      "text_key": "2969233a74b359a0",
+      "published": "2026-12-06",
+      "source_url": "https://www.youtube.com/watch?v=2bUNrvm_84I",
+      "source_kind": "analyst_notes",
+      "evidence": "commentary"
+    },
+    {
+      "file_id": "e6f8e938-local",
+      "file_name": "Many of 2026's biggest stories happened at work (Revelio Labs, year in review), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:31Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/many-of-2026-s-biggest-stories-happened-at-work-revelio-labs-year-in-review-note--e6f8e938.md",
+      "synthesis_path": [
+        "synthesis/by_field/ai_layoffs.md",
+        "synthesis/by_field/new_jobs_and_counterevidence.md",
+        "synthesis/by_field/entry_level_hiring.md"
+      ],
+      "fields": [
+        "ai_layoffs",
+        "new_jobs_and_counterevidence",
+        "entry_level_hiring"
+      ],
+      "summary": "Revelio Labs reviews the job market of 2026. Nearly half of the companies that blamed AI for cuts do not fit the AI story. Companies that took up AI grew more than others. Moves into beginner jobs are weak.",
+      "key_concepts": [
+        "Revelio Labs",
+        "Miles Jennings",
+        "Ben Zweig",
+        "AI layoffs",
+        "Block",
+        "Microsoft",
+        "adopters",
+        "RPLS"
+      ],
+      "text_key": "510edd7ebed367b5",
+      "published": "2026-12-14",
+      "source_url": "https://reveliolabs.com/blog/2026-year-in-review-layoffs-ai-job-market",
+      "source_kind": "analyst_notes",
+      "evidence": "commentary"
+    },
+    {
+      "file_id": "7df21389-local",
+      "file_name": "The Real AI Job Destroyer Isn't Mass Layoffs, but a Silent Hiring Freeze (Wall Street Journal), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:31Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/the-real-ai-job-destroyer-isn-t-mass-layoffs-but-a-silent-hiring-freeze-wall-str--7df21389.md",
+      "synthesis_path": [
+        "synthesis/by_field/ai_layoffs.md",
+        "synthesis/by_field/entry_level_hiring.md"
+      ],
+      "fields": [
+        "ai_layoffs",
+        "entry_level_hiring"
+      ],
+      "summary": "The Wall Street Journal says AI removes jobs mostly by leaving roles empty, not by mass layoffs. ServiceNow says it would have added about 9,500 people this year without AI. Most examples are what companies say.",
+      "key_concepts": [
+        "Wall Street Journal",
+        "silent hiring freeze",
+        "ServiceNow",
+        "Bill McDermott",
+        "Meta",
+        "Snap",
+        "Waste Management",
+        "AIDE Institute",
+        "long-term unemployed"
+      ],
+      "text_key": "ca584912d26c7920",
+      "published": "2026-12-17",
+      "source_url": "https://www.tovima.com/wsj/the-real-ai-job-destroyer-isnt-mass-layoffs-but-a-silent-hiring-freeze/",
+      "source_kind": "analyst_notes",
+      "evidence": "employer_claim"
+    },
+    {
+      "file_id": "edcbee41-local",
+      "file_name": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right (Reuters), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:31Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-they-re-rig--edcbee41.md",
+      "synthesis_path": [
+        "synthesis/by_field/entry_level_hiring.md",
+        "synthesis/by_field/occupations_and_exposure.md"
+      ],
+      "fields": [
+        "entry_level_hiring",
+        "occupations_and_exposure"
+      ],
+      "summary": "Reuters collects data from several countries. Hiring of young people in jobs open to AI is down in the US, France, South Korea and India. Senior jobs show little change. Researchers say this does not prove that AI is the cause.",
+      "key_concepts": [
+        "Reuters",
+        "India",
+        "France",
+        "South Korea",
+        "Jason Furman",
+        "David Autor",
+        "young workers"
+      ],
+      "text_key": "a99fc9fac877e924",
+      "published": "2026-12-19",
+      "source_url": "https://bdnews24.com/technology/a64usu9o9j",
+      "source_kind": "analyst_notes",
+      "evidence": "commentary"
+    },
+    {
+      "file_id": "a46ae5bf-local",
+      "file_name": "US government AI jobs hub finds no wide job loss (Fortune, December 2026), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:31Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/us-government-ai-jobs-hub-finds-no-wide-job-loss-fortune-december-2026-notes--a46ae5bf.md",
+      "synthesis_path": [
+        "synthesis/by_field/new_jobs_and_counterevidence.md",
+        "synthesis/by_field/policy_and_law.md"
+      ],
+      "fields": [
+        "new_jobs_and_counterevidence",
+        "policy_and_law"
+      ],
+      "summary": "The US government opened the SI Workforce Hub on December 16, 2026. Its first analysis finds no wide job loss from AI. It asks for a closer look at young workers and routine office jobs. It also counts about 3.7 million job ads tied to AI buildings and equipment since 2023.",
+      "key_concepts": [
+        "SI Workforce Hub",
+        "Department of Labor",
+        "data center jobs",
+        "Bill Gates",
+        "Dario Amodei",
+        "Indeed",
+        "Fortune"
+      ],
+      "text_key": "11805f8e5647c8fe",
+      "published": "2026-12-21",
+      "source_url": "https://fortune.com/2026/12/21/trump-si-workforce-hub-ai-jobs-findings",
+      "source_kind": "analyst_notes",
+      "evidence": "commentary"
+    },
+    {
+      "file_id": "62f81d50-local",
+      "file_name": "A.I. Is Slowing the Hiring of Young Workers (New York Times), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:56Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/a-i-is-slowing-the-hiring-of-young-workers-new-york-times-notes--62f81d50.md",
+      "synthesis_path": [
+        "synthesis/by_field/entry_level_hiring.md",
+        "synthesis/by_field/occupations_and_exposure.md"
+      ],
+      "fields": [
+        "entry_level_hiring",
+        "occupations_and_exposure"
+      ],
+      "summary": "The New York Times says that economists who doubted the effect of AI on young workers now change their minds. A study by MIT and Microsoft finds 29% less technical hiring at companies that use AI coding tools, with no rise in layoffs. The article was read second-hand.",
+      "key_concepts": [
+        "New York Times",
+        "Ben Casselman",
+        "Sydney Ember",
+        "Lindsey Raymond",
+        "Eleanor Dillon",
+        "MIT",
+        "Microsoft",
+        "Burning Glass Institute",
+        "Nela Richardson"
+      ],
+      "text_key": "e8bbedfdd218f3d1",
+      "published": "2026-12-21",
+      "source_url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+      "source_kind": "analyst_notes",
+      "evidence": "commentary"
+    },
+    {
+      "file_id": "b841da92-local",
+      "file_name": "What Comes Next? Housing Market, Inflation, Interest Rates (@financial_freedom101), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:56Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/what-comes-next-housing-market-inflation-interest-rates-financial-freedom101-not--b841da92.md",
+      "synthesis_path": [
+        "synthesis/by_field/macro_economy.md",
+        "synthesis/by_field/labor_market_data.md"
+      ],
+      "fields": [
+        "macro_economy",
+        "labor_market_data"
+      ],
+      "summary": "Notes on the whole video of December 22, 2026. His labor numbers match BLS. He reads them as a weak job market with high prices, but not a recession. He does not say that AI takes jobs. He does say that workers get the smallest share of output since 1947.",
+      "key_concepts": [
+        "financial_freedom101",
+        "whiteboard",
+        "unemployment",
+        "payroll revisions",
+        "long-term unemployed",
+        "JOLTS",
+        "Fed",
+        "labor share",
+        "leading index",
+        "housing"
+      ],
+      "text_key": "4664e82ef1bb2583",
+      "published": "2026-12-22",
+      "source_url": "https://www.youtube.com/watch?v=KfFGwG6L7RA",
+      "source_kind": "analyst_notes",
+      "evidence": "commentary"
+    },
+    {
+      "file_id": "76e06777-local",
+      "file_name": "Weekly jobless claims and the attacks on state unemployment systems, December 2026, notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:31Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/weekly-jobless-claims-and-the-attacks-on-state-unemployment-systems-december-202--76e06777.md",
+      "synthesis_path": [
+        "synthesis/by_field/labor_market_data.md"
+      ],
+      "fields": [
+        "labor_market_data"
+      ],
+      "summary": "New claims for unemployment pay were 181,000 in the week that ended December 19, 2026, very low. But attacks on state computer systems make the December numbers hard to trust.",
+      "key_concepts": [
+        "initial claims",
+        "jobless claims",
+        "Department of Labor",
+        "cyberattack",
+        "state unemployment systems",
+        "estimated states"
+      ],
+      "text_key": "06080d46dd6f74f0",
+      "published": "2026-12-23",
+      "source_url": "https://www.dol.gov/ui/data.pdf",
+      "source_kind": "analyst_notes",
+      "evidence": "measured"
+    },
+    {
+      "file_id": "d898eb8c-local",
+      "file_name": "Roman Yampolskiy on jobs and basic income (Decoded Genius, July 2026), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:56Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/roman-yampolskiy-on-jobs-and-basic-income-decoded-genius-july-2026-notes--d898eb8c.md",
+      "synthesis_path": [
+        "synthesis/by_field/forecasts_and_commentary.md",
+        "synthesis/by_field/policy_and_law.md"
+      ],
+      "fields": [
+        "forecasts_and_commentary",
+        "policy_and_law"
+      ],
+      "summary": "AI safety researcher Roman Yampolskiy describes a future where AI leaves 99% of workers without a job. Computer work goes first, and physical work later. He thinks a basic income paid from AI profits could work, but that people will miss a purpose.",
+      "key_concepts": [
+        "Roman Yampolskiy",
+        "99 percent unemployment",
+        "universal basic income",
+        "post-labor economics",
+        "safe careers"
+      ],
+      "text_key": "ab492623c44a2987",
+      "published": "2026-07-01",
+      "source_url": null,
+      "source_kind": "analyst_notes",
+      "evidence": "forecast"
+    },
+    {
+      "file_id": "f1d46e44-local",
+      "file_name": "Daniel Kokotajlo on jobs (Diary of a CEO, July 2026), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:56Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/daniel-kokotajlo-on-jobs-diary-of-a-ceo-july-2026-notes--f1d46e44.md",
+      "synthesis_path": [
+        "synthesis/by_field/forecasts_and_commentary.md"
+      ],
+      "fields": [
+        "forecasts_and_commentary"
+      ],
+      "summary": "Former OpenAI researcher Daniel Kokotajlo expects mass unemployment in 2028 or 2029, after AI becomes superhuman, and then fast. In mid 2026 he saw only a little job loss. He says AI is not yet a full replacement for a worker in almost any field.",
+      "key_concepts": [
+        "Daniel Kokotajlo",
+        "AI 2027",
+        "AI Futures Project",
+        "mass unemployment",
+        "2028",
+        "2029",
+        "superintelligence"
+      ],
+      "text_key": "a41b3aa3358fe508",
+      "published": "2026-07-13",
+      "source_url": null,
+      "source_kind": "analyst_notes",
+      "evidence": "forecast"
+    },
+    {
+      "file_id": "7394848a-local",
+      "file_name": "An Anthropic safety researcher on permanent unemployment (Palisade Research), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:56Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/an-anthropic-safety-researcher-on-permanent-unemployment-palisade-research-notes--7394848a.md",
+      "synthesis_path": [
+        "synthesis/by_field/forecasts_and_commentary.md"
+      ],
+      "fields": [
+        "forecasts_and_commentary"
+      ],
+      "summary": "A current Anthropic safety researcher says that almost all people will very likely become unable to find paid work, in the end. He expects a long gap first, because robots must be built. These are his own views.",
+      "key_concepts": [
+        "Palisade Research",
+        "Anthropic",
+        "permanent unemployment",
+        "robots",
+        "superhuman AI"
+      ],
+      "text_key": "8605ce6f8769c3a8",
+      "published": "2026-11-15",
+      "source_url": "https://www.youtube.com/watch?v=OPZCQk8jF-I",
+      "source_kind": "analyst_notes",
+      "evidence": "forecast"
+    },
+    {
+      "file_id": "514cf212-local",
+      "file_name": "The Last Economy by Emad Mostaque: the work and pay part, notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:56Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/the-last-economy-by-emad-mostaque-the-work-and-pay-part-notes--514cf212.md",
+      "synthesis_path": [
+        "synthesis/by_field/forecasts_and_commentary.md",
+        "synthesis/by_field/macro_economy.md"
+      ],
+      "fields": [
+        "forecasts_and_commentary",
+        "macro_economy"
+      ],
+      "summary": "Emad Mostaque argues in his free book that AI makes thinking cheap and breaks the link between work and pay. He gives a window of about 1,000 days, to May 2028. A check found that his numbers on wages do not match the usual source.",
+      "key_concepts": [
+        "Emad Mostaque",
+        "The Last Economy",
+        "1000 days",
+        "May 2028",
+        "pay and work",
+        "GDP"
+      ],
+      "text_key": "34abe13ef0caf0d4",
+      "published": "2026-12-11",
+      "source_url": "https://ii.inc/the-last-economy",
+      "source_kind": "analyst_notes",
+      "evidence": "forecast"
+    },
+    {
+      "file_id": "46909580-local",
+      "file_name": "AI and young workers: 12 claims, December 2026",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:56Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/ai-and-young-workers-12-claims-december-2026--46909580.md",
+      "synthesis_path": [
+        "synthesis/by_field/entry_level_hiring.md",
+        "synthesis/by_field/occupations_and_exposure.md"
+      ],
+      "fields": [
+        "entry_level_hiring",
+        "occupations_and_exposure"
+      ],
+      "summary": "A check of 12 claims. Stanford finds a 19% gap for young workers in jobs open to AI. It shrinks to 8% and is not significant with all controls. A UCLA study finds no clear rise in unemployment of new graduates. The result: something real hurts junior hiring, but AI is not proven as the cause.",
+      "key_concepts": [
+        "Stanford",
+        "Canaries",
+        "Fairlie and Wu",
+        "ADP",
+        "American Community Survey",
+        "Amodei"
+      ],
+      "text_key": "fab985d8d48b2f37",
+      "published": "2026-12-21",
+      "source_url": null,
+      "source_kind": "analyst_notes",
+      "evidence": "commentary"
+    },
+    {
+      "file_id": "ee7673c5-local",
+      "file_name": "JOB LOSS monthly pulse, December 2026",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-24T03:52:56Z",
+      "last_processed": "2026-12-24T03:53:41Z",
+      "status": "processed",
+      "corpus_path": "corpus/job-loss-monthly-pulse-december-2026--ee7673c5.md",
+      "synthesis_path": [
+        "synthesis/by_field/labor_market_data.md",
+        "synthesis/by_field/ai_layoffs.md",
+        "synthesis/by_field/entry_level_hiring.md"
+      ],
+      "fields": [
+        "labor_market_data",
+        "ai_layoffs",
+        "entry_level_hiring"
+      ],
+      "summary": "Verdict for December 2026: SLOW. AI closes the door for beginners more than it takes jobs from people who have one. US unemployment was 4.0% in November, but part of the fall from last year comes from people who left the job market.",
+      "key_concepts": [
+        "monthly pulse",
+        "scoreboard",
+        "verdict",
+        "SLOW",
+        "hiring freeze",
+        "revisions",
+        "participation"
+      ],
+      "text_key": "fefaa4fa01436478",
+      "published": "2026-12-23",
+      "source_url": null,
+      "source_kind": "analyst_notes",
+      "evidence": "commentary"
+    }
+  ]
+}

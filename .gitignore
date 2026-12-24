@@ -1,0 +1,13 @@
+.env
+.private-words
+__pycache__/
+*.pyc
+.DS_Store
+logs/
+credentials.json
+*credentials*.json
+*token*.json
+
+# Search index. build_index.py makes it again from corpus/ and synthesis/.
+index.db
+index.db.tmp

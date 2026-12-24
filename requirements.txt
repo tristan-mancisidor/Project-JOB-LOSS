@@ -1,0 +1,2 @@
+# The tests and the search need nothing. mcp is for mcp_server.py only.
+mcp<2

@@ -1,0 +1,74 @@
+# Occupations And Exposure
+
+## Research on AI and the labor market is still in the first inning (Brookings, Kolko), notes
+**Processed:** 2026-12-24
+
+Jed Kolko reviews the studies and calls the evidence inconclusive. Results change with the way a study measures which jobs are open to AI. Job ads in those fields started to fall in 2022, before ChatGPT.
+
+**Key Concepts:** Jed Kolko, Brookings, AI exposure measures, interest rates, job postings
+
+---
+
+## You're (not) Hired: AI and Early Career Hiring (Census Bureau working paper, Tucker), notes
+**Processed:** 2026-12-24
+
+A Census Bureau economist finds about 159,000 fewer jobs for people aged 22 to 24 in the industries most open to AI, from late 2022 to mid 2025. The loss comes from less hiring, not from more firing. The author says it is too early to call this the long-run effect of AI.
+
+**Key Concepts:** Lee Tucker, Census Bureau, Quarterly Workforce Indicators, 159000 jobs, ages 22 to 24, hiring
+
+---
+
+## Mercor economist Aidan Barton on AI, accountants and benchmarks, interview notes
+**Processed:** 2026-12-24
+
+Mercor says human accountants scored about 40 percent on its test tasks and that current AI models now ace them. Barton stresses that a task is not a job, and that about 90 percent of US work hours have no benchmark. Mercor sells AI training data, so it has an interest.
+
+**Key Concepts:** Mercor, Aidan Barton, APEX Accounting, benchmarks, tasks versus jobs
+
+---
+
+## AI-Assisted Programming and Labor Demand (Raymond, MIT, and Dillon, Microsoft Research), notes
+**Processed:** 2026-12-24
+
+At 5,414 large companies, technical hiring fell about 29% per quarter after they took up an AI coding tool. Hiring of junior software engineers fell about 40%. Senior hiring and job separations did not change clearly. The range of possible values is wide and includes no fall.
+
+**Key Concepts:** Lindsey Raymond, Eleanor Dillon, GitHub Copilot, junior software engineers, technical hiring, Revelio Labs
+
+---
+
+## Job Finding and Unemployment in the Age of AI (Cleveland Fed), notes
+**Processed:** 2026-12-24
+
+The Cleveland Fed finds that unemployment rose about 1 percentage point more in the jobs most open to AI than in the least open. People there take longer to find work. They do not lose jobs more often. The gap is largest for ages 23 to 30.
+
+**Key Concepts:** Cleveland Fed, Alexander Cline, Baris Kaymak, job finding rate, unemployment, Current Population Survey
+
+---
+
+## Young people fear AI is taking their jobs. Mounting evidence suggests they're right (Reuters), notes
+**Processed:** 2026-12-24
+
+Reuters collects data from several countries. Hiring of young people in jobs open to AI is down in the US, France, South Korea and India. Senior jobs show little change. Researchers say this does not prove that AI is the cause.
+
+**Key Concepts:** Reuters, India, France, South Korea, Jason Furman, David Autor, young workers
+
+---
+
+## A.I. Is Slowing the Hiring of Young Workers (New York Times), notes
+**Processed:** 2026-12-24
+
+The New York Times says that economists who doubted the effect of AI on young workers now change their minds. A study by MIT and Microsoft finds 29% less technical hiring at companies that use AI coding tools, with no rise in layoffs. The article was read second-hand.
+
+**Key Concepts:** New York Times, Ben Casselman, Sydney Ember, Lindsey Raymond, Eleanor Dillon, MIT, Microsoft, Burning Glass Institute, Nela Richardson
+
+---
+
+## AI and young workers: 12 claims, December 2026
+**Processed:** 2026-12-24
+
+A check of 12 claims. Stanford finds a 19% gap for young workers in jobs open to AI. It shrinks to 8% and is not significant with all controls. A UCLA study finds no clear rise in unemployment of new graduates. The result: something real hurts junior hiring, but AI is not proven as the cause.
+
+**Key Concepts:** Stanford, Canaries, Fairlie and Wu, ADP, American Community Survey, Amodei
+
+---
+
