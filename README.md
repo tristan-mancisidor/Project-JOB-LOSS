@@ -5,7 +5,7 @@ and is it slow or fast?**
 
 **Answer for December 2026: SLOW.** AI closes the door for beginners more than it takes
 jobs from people who have one. Read the
-[December 2026 report](corpus/job-loss-monthly*). A new report comes out each month.
+[December 2026 report](corpus/job-loss-monthly-pulse-december-2026--ee7673c5.md). A new report comes out each month.
 
 ## What is here
 
