@@ -1,3 +1,5 @@
+![A modern office at dawn. The desks on the left look used. The desks on the right are empty, next to rows of computer servers. The title says JOB LOSS.](images/banner.jpg)
+
 # Project JOB LOSS
 
 A public, searchable library that tracks one question: **is AI removing human jobs,
@@ -44,3 +46,5 @@ a list of private words in `.private-words`. Git ignores that file.
 ## License
 
 Code: MIT. Notes, reports and `metrics.csv`: CC BY 4.0. See `LICENSE`.
+
+Google Gemini made the picture at the top. It is not a photo of a real office.
