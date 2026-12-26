@@ -11,6 +11,21 @@
 | Fairlie and Wu (UCLA), IZA 18945 | Jobless rate of new graduates. Found no clear rise | https://docs.iza.org/dp18945.pdf |
 | State layoff notices with an AI question | New York (since March 2025), Connecticut (since October 2026), California (from January 2027, SB 951) | state labor departments |
 
+## Ripple effects (watch only; they never decide the verdict)
+If AI removes many office jobs, the harm can spread to other parts of life. These numbers
+would show it early. **A move here does not prove that AI is the cause.** Rates, prices, rules
+and the normal business cycle move them too. Always write the other possible cause next to it.
+
+| Ripple | Number to watch | How often | Start value (read on 2026-12-25) | Where |
+|---|---|---|---|---|
+| Office workers lose jobs | Unemployment, bachelor's degree or higher, age 25+ | Monthly | 2.4% in Nov 2026; 2.9% in Nov 2025. Better, so no sign of harm | https://www.bls.gov/news.release/empsit.t04.htm |
+| Families fall behind on the house | Mortgage debt that becomes 90+ days late | Quarterly | 1.60% in Q3 2026; 1.28% in Q3 2025. Worse | https://www.newyorkfed.org/microeconomics/hhdc |
+| Less tax from paychecks | Income and payroll tax withheld from pay | Monthly | $600 billion in Oct and Nov 2026; $551 billion one year before. Up, partly because of an extra Monday | https://www.cbo.gov/topics/budget/monthly-budget-review |
+| People use retirement money early | Share of Vanguard 401(k) savers with a hardship withdrawal | Yearly | 6% in 2025; 5% in 2024. Worse, but new rules also made it easier | https://www.cbsnews.com/news/401k-hardship-withdrawals-rise-vanguard-report |
+
+Ripples with no good number yet: fewer beginners who become experts, a career that loses its
+value, and lost health cover. Do not invent a number for them.
+
 ## Major news outlets (look each month)
 Look for new stories on AI and jobs in these: Wall Street Journal, New York Times,
 Reuters, Bloomberg, Financial Times, Washington Post, Associated Press, Fortune.

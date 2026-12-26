@@ -145,9 +145,14 @@ File name: `pulse_YYYY-MM.md`, with the month in which the report is made. The j
 is from the month before. Copy the shape of the newest report. Its parts are:
 unemployment with participation next to it, the verdict and whether it changed, the five
 dials (now, month before, one year before), revisions, the best evidence for and against
-fast job loss, @financial_freedom101, warnings about the data, what to watch next, what
-could not be read, and sources. Write short sentences in simple words. Always write a
+fast job loss, ripple effects, @financial_freedom101, warnings about the data, what to
+watch next, what could not be read, and sources. Write short sentences in simple words. Always write a
 report: "no change" is a result.
+
+"Ripple effects" is a short part with two pieces. First, the numbers from the ripple table
+in `SOURCES.md`, each with the value from one year before and another possible cause. Then a
+few ideas on what could follow, marked as ideas and not proof. Ripples never decide the
+verdict. A quarterly or yearly number that is not new says "no new data".
 
 ## Tests
 
