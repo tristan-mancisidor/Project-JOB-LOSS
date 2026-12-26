@@ -72,3 +72,12 @@ A check of 12 claims. Stanford finds a 19% gap for young workers in jobs open to
 
 ---
 
+## Every white collar job will change: Diamandis, Kurzweil, Rowe and others (Genius Network, talks from 2018 to 2026), notes
+**Processed:** 2026-12-26
+
+A one-hour mix of 17 clips from a paid group for business owners. The speakers agree that AI will change office work, but they do not agree on whether jobs will be fewer or more. The clips come from 2018 to 2026 and the video does not date them, so do not read them as one forecast from December 2026.
+
+**Key Concepts:** Peter Diamandis, Ray Kurzweil, Mike Rowe, Kasim Aslam, Vishen Lakhiani, Genius Network, white-collar work, skilled trades, radiologists, robots, basic income, K-shaped economy, old clips
+
+---
+

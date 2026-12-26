@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T03:53:41Z",
+  "last_updated": "2026-12-26T04:11:18Z",
   "documents": [
     {
       "file_id": "ac51de18-local",
@@ -907,6 +907,46 @@
       "text_key": "fefaa4fa01436478",
       "published": "2026-12-23",
       "source_url": null,
+      "source_kind": "analyst_notes",
+      "evidence": "commentary"
+    },
+    {
+      "file_id": "49012890-local",
+      "file_name": "Every white collar job will change: Diamandis, Kurzweil, Rowe and others (Genius Network, talks from 2018 to 2026), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-26T04:11:18Z",
+      "last_processed": "2026-12-26T04:11:18Z",
+      "status": "processed",
+      "corpus_path": "corpus/every-white-collar-job-will-change-diamandis-kurzweil-rowe-and-others-genius-net--49012890.md",
+      "synthesis_path": [
+        "synthesis/by_field/forecasts_and_commentary.md",
+        "synthesis/by_field/new_jobs_and_counterevidence.md",
+        "synthesis/by_field/occupations_and_exposure.md"
+      ],
+      "fields": [
+        "forecasts_and_commentary",
+        "new_jobs_and_counterevidence",
+        "occupations_and_exposure"
+      ],
+      "summary": "A one-hour mix of 17 clips from a paid group for business owners. The speakers agree that AI will change office work, but they do not agree on whether jobs will be fewer or more. The clips come from 2018 to 2026 and the video does not date them, so do not read them as one forecast from December 2026.",
+      "key_concepts": [
+        "Peter Diamandis",
+        "Ray Kurzweil",
+        "Mike Rowe",
+        "Kasim Aslam",
+        "Vishen Lakhiani",
+        "Genius Network",
+        "white-collar work",
+        "skilled trades",
+        "radiologists",
+        "robots",
+        "basic income",
+        "K-shaped economy",
+        "old clips"
+      ],
+      "text_key": "031ee2b4a6ceb363",
+      "published": "2026-12-23",
+      "source_url": "https://www.youtube.com/watch?v=NQALp0pTlSY",
       "source_kind": "analyst_notes",
       "evidence": "commentary"
     }
