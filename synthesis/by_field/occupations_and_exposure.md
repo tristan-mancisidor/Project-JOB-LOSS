@@ -90,3 +90,12 @@ Kodiak AI now moves IKEA goods each day between Dallas and Houston with nobody i
 
 ---
 
+## Future of Jobs Report 2027, jobs outlook (World Economic Forum, December 2026), notes
+**Processed:** 2026-12-27
+
+Large employers expect 217 million new jobs and 128 million lost jobs in the world by 2032. They expect AI to make about 19 million jobs and remove about 18 million, so almost no change in total. Office support jobs lose most. This is what employers expect, not a count.
+
+**Key Concepts:** World Economic Forum, Future of Jobs Report 2027, Alex The Analyst, employer survey, 2032 forecast, clerical jobs, cashiers, data entry, web developers, truck drivers, nurses, job churn
+
+---
+

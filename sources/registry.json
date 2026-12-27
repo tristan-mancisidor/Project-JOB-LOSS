@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T21:55:02Z",
+  "last_updated": "2026-12-27T22:03:42Z",
   "documents": [
     {
       "file_id": "ac51de18-local",
@@ -1019,6 +1019,45 @@
       "text_key": "af3b74e570bacc1b",
       "published": "2026-12-21",
       "source_url": "https://www.youtube.com/watch?v=2esNdX4-djY",
+      "source_kind": "analyst_notes",
+      "evidence": "forecast"
+    },
+    {
+      "file_id": "b74c6410-local",
+      "file_name": "Future of Jobs Report 2027, jobs outlook (World Economic Forum, December 2026), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-27T22:03:42Z",
+      "last_processed": "2026-12-27T22:03:42Z",
+      "status": "processed",
+      "corpus_path": "corpus/future-of-jobs-report-2027-jobs-outlook-world-economic-forum-december-2026-notes--b74c6410.md",
+      "synthesis_path": [
+        "synthesis/by_field/forecasts_and_commentary.md",
+        "synthesis/by_field/occupations_and_exposure.md",
+        "synthesis/by_field/new_jobs_and_counterevidence.md"
+      ],
+      "fields": [
+        "forecasts_and_commentary",
+        "occupations_and_exposure",
+        "new_jobs_and_counterevidence"
+      ],
+      "summary": "Large employers expect 217 million new jobs and 128 million lost jobs in the world by 2032. They expect AI to make about 19 million jobs and remove about 18 million, so almost no change in total. Office support jobs lose most. This is what employers expect, not a count.",
+      "key_concepts": [
+        "World Economic Forum",
+        "Future of Jobs Report 2027",
+        "Alex The Analyst",
+        "employer survey",
+        "2032 forecast",
+        "clerical jobs",
+        "cashiers",
+        "data entry",
+        "web developers",
+        "truck drivers",
+        "nurses",
+        "job churn"
+      ],
+      "text_key": "c4627ff8fbde281a",
+      "published": "2026-12-03",
+      "source_url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027/2-jobs-outlook",
       "source_kind": "analyst_notes",
       "evidence": "forecast"
     }
