@@ -41,12 +41,9 @@ Each item in the library has one of five tags. A government count and a company'
 | `forecast` | It is a guess about the future. |
 | `commentary` | It is an opinion, or a summary such as our own reports. |
 
-## What JOB LOSS is not
+## What to know before you quote it
 
-- It is not proof that AI took a certain job. Most sources cannot show that.
-- It is not a copy of other people's work. The notes are in our own words and link to the original. The rights to the original works stay with their owners.
-- It is not financial, legal or career advice.
-- It is not perfect. AI writes the notes mostly from summaries of web pages. Open the source before you quote a number.
+Most sources can show a trend, but not that AI took a certain job. AI writes the notes, mostly from summaries of web pages, so open the source before you quote a number. The notes are in our own words, and the rights to the original works stay with their owners. This is not financial, legal or career advice.
 
 ## More
 
@@ -55,7 +52,7 @@ Each item in the library has one of five tags. A government count and a company'
 - [The sources we check each month](SOURCES.md)
 - [The log of monthly reports](LOG.md)
 
-AI (Claude) helps to research and write these reports. Google Gemini made the banner picture. It does not show a real office. A person approves each monthly report before it goes in. If you find a mistake, please open an issue.
+Claude, an AI made by Anthropic, helps to research and write these reports, and a person approves each one. Google Gemini made the banner picture. If you find a mistake, please open an issue.
 
 ## Search it on your computer
 
