@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T15:50:43Z",
+  "last_updated": "2026-12-27T21:55:02Z",
   "documents": [
     {
       "file_id": "ac51de18-local",
@@ -954,8 +954,8 @@
       "file_id": "2394967a-local",
       "file_name": "Kodiak AI starts driverless trucks on a Texas highway (Fox Business interview and company news, December 2026), notes",
       "mime_type": "text/markdown",
-      "last_modified": "2026-12-27T15:29:53Z",
-      "last_processed": "2026-12-27T15:29:53Z",
+      "last_modified": "2026-12-27T21:55:01Z",
+      "last_processed": "2026-12-27T21:55:02Z",
       "status": "processed",
       "corpus_path": "corpus/kodiak-ai-starts-driverless-trucks-on-a-texas-highway-fox-business-interview-and--2394967a.md",
       "synthesis_path": [
@@ -968,7 +968,7 @@
         "occupations_and_exposure",
         "new_jobs_and_counterevidence"
       ],
-      "summary": "Kodiak AI now moves IKEA goods each day between Dallas and Houston with nobody in the cab. It is a very small start: reports say one to five trucks, and the US has about 2.2 million heavy-truck drivers. It shows that the technology works on one road. It does not show that drivers lost jobs.",
+      "summary": "Kodiak AI now moves IKEA goods each day between Dallas and Houston with nobody in the cab. It is a very small start: reports say one to five trucks, and the US has about 2.2 million heavy-truck drivers. The head of Kodiak says that customers do not have to hire as many drivers. That is a company claim. Nobody has counted lost jobs.",
       "key_concepts": [
         "Kodiak AI",
         "Don Burnette",
@@ -981,9 +981,9 @@
         "long-haul",
         "transportation"
       ],
-      "text_key": "876e3649743d41bc",
-      "published": "2026-12-16",
-      "source_url": "https://www.foxbusiness.com/video/6409797340112",
+      "text_key": "09ea3675f2b7683d",
+      "published": "2026-12-25",
+      "source_url": "https://www.youtube.com/watch?v=A0BEbchF7Lw",
       "source_kind": "analyst_notes",
       "evidence": "employer_claim"
     },
@@ -991,8 +991,8 @@
       "file_id": "e4b82443-local",
       "file_name": "AI Trends 2027: What's next for AI agents (IBM Technology, December 2026), notes",
       "mime_type": "text/markdown",
-      "last_modified": "2026-12-27T15:50:43Z",
-      "last_processed": "2026-12-27T15:50:43Z",
+      "last_modified": "2026-12-27T21:55:01Z",
+      "last_processed": "2026-12-27T21:55:02Z",
       "status": "processed",
       "corpus_path": "corpus/ai-trends-2027-what-s-next-for-ai-agents-ibm-technology-december-2026-notes--e4b82443.md",
       "synthesis_path": [
@@ -1003,19 +1003,20 @@
         "forecasts_and_commentary",
         "ai_capability_and_adoption"
       ],
-      "summary": "Two IBM experts give eight guesses about AI in 2027. The main one for work is that AI agents will finish long jobs without help. The review that we read mentions no guess about the number of jobs. IBM sells tools for AI agents. This is for discussion and is not evidence of job loss.",
+      "summary": "Two IBM experts give eight guesses about AI in 2027. The main one for work is that AI agents will finish long tasks without help. They do not say that jobs will be lost, and they give no number of jobs. IBM sells tools for AI agents. This is for discussion and is not evidence of job loss.",
       "key_concepts": [
         "IBM",
         "Martin Keen",
         "Aaron Baughman",
         "AI agents",
+        "digital workers",
         "long-horizon agents",
         "continual learning",
         "AI-native",
         "pair programming",
         "2027 forecast"
       ],
-      "text_key": "af609c72b7f772dd",
+      "text_key": "af3b74e570bacc1b",
       "published": "2026-12-21",
       "source_url": "https://www.youtube.com/watch?v=2esNdX4-djY",
       "source_kind": "analyst_notes",

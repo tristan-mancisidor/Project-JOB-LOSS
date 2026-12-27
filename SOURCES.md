@@ -50,5 +50,6 @@ These are guesses about the future, not data. When the check date comes, write w
 
 | Who | Said on | The guess | Check on | What would show it | Result |
 |---|---|---|---|---|---|
-| IBM Technology ([video](https://www.youtube.com/watch?v=2esNdX4-djY)) | 2026-12-21 | 2027 is the year of AI agents that finish long tasks | End of 2027 | Independent tests of long tasks, and companies that use such agents each day | Open |
-| IBM Technology (same video) | 2026-12-21 | People work side by side with AI in more jobs, such as video editing | End of 2027 | Surveys of how workers use AI, outside coding | Open |
+| IBM Technology ([video](https://www.youtube.com/watch?v=2esNdX4-djY)) | 2026-12-21 | 2027 is the year of AI agents that work on long tasks. Today most work for a few minutes, he says | End of 2027 | Independent tests of long tasks, and companies that use such agents each day | Open |
+| IBM Technology (same video) | 2026-12-21 | People and AI work as a pair in far more software jobs, such as video editing | End of 2027 | Surveys of how workers use AI, outside coding | Open |
+| IBM Technology (same video) | 2026-12-21 | AI models start to learn from their agents' own work. He calls it a long shot | End of 2027 | A big AI company sells a model that does this | Open |

@@ -1,20 +1,20 @@
 ---
 title: "Kodiak AI starts driverless trucks on a Texas highway (Fox Business interview and company news, December 2026), notes"
-published: 2026-12-16
-source_url: https://www.foxbusiness.com/video/6409797340112
+published: 2026-12-25
+source_url: https://www.youtube.com/watch?v=A0BEbchF7Lw
 source_kind: analyst_notes
 evidence: employer_claim
 file_id: 2394967a-local
 mime_type: text/markdown
-last_modified: 2026-12-27T15:29:53Z
+last_modified: 2026-12-27T21:55:01Z
 ingested: 2026-12-27
 fields: [ai_capability_and_adoption, occupations_and_exposure, new_jobs_and_counterevidence]
 key_concepts: [Kodiak AI, Don Burnette, IKEA, Aurora, driverless trucks, truck drivers, Dallas, Houston, long-haul, transportation]
-summary: "Kodiak AI now moves IKEA goods each day between Dallas and Houston with nobody in the cab. It is a very small start: reports say one to five trucks, and the US has about 2.2 million heavy-truck drivers. It shows that the technology works on one road. It does not show that drivers lost jobs."
+summary: "Kodiak AI now moves IKEA goods each day between Dallas and Houston with nobody in the cab. It is a very small start: reports say one to five trucks, and the US has about 2.2 million heavy-truck drivers. The head of Kodiak says that customers do not have to hire as many drivers. That is a company claim. Nobody has counted lost jobs."
 ---
 
 # Kodiak AI starts driverless trucks on a Texas highway (Fox Business interview and company news, December 2026), notes
-These are notes in our own words. We did not hear the interview. We read the Fox Business page about it, the company's news release and other reports. The Fox page gives the date 2026-12-16. The YouTube copy shows 2026-12-25.
+These are notes in our own words. We read the captions of the interview (under 4 minutes), the company's news release and other reports. Captions can have a wrong word. The date is the one on YouTube. A page on the Fox Business site gives 2026-12-16.
 
 ## What happened
 - The first run with nobody in the cab was on 2026-12-05. The company announced the service on 2026-12-14.
@@ -27,7 +27,14 @@ These are notes in our own words. We did not hear the interview. We read the Fox
 - Plans, not facts: one customer agreed to 75 trucks. A second company, Aurora, has a target of more than 200 driverless trucks by the end of February 2027.
 - The US had about 2,221,200 heavy-truck driver jobs in 2025 (BLS). Even 200 trucks is about 1 for each 11,000 of those jobs.
 
+## What the head of Kodiak said (Don Burnette)
+- The host asked how much money customers save. He said that they do not have to hire as many drivers. **This is the clearest claim about jobs in the interview.**
+- He also said that the country has a big shortage of drivers, and that fewer accidents make insurance cheaper. He gave no numbers. We did not check these claims.
+- He said that the service is ready to grow. He named El Paso, Laredo and Atlanta as next places.
+- The host said that Aurora, a competitor, started with no driver and then put a person back in the cab. We did not check why.
+
 ## Claims that jobs go away
+- The company itself says that customers can hire fewer drivers. So the first effect may be drivers who are never hired, not drivers who are fired. A layoff count would not show that.
 - A 2022 study (Mohan and Vaishnav) looked at the hours that long-haul drivers work. If the trucks work in all of the mainland US and in all weather, up to 94% of those hours could be automated. If they work only in the warm southern states, it is about 10%. This is what could be automated, not a count of lost jobs.
 - One night truck with no driver is work that a person did before. Nobody has published how many drivers this service replaced.
 
@@ -45,6 +52,8 @@ These are notes in our own words. We did not hear the interview. We read the Fox
 - The BLS count of heavy-truck drivers, and pay for long-haul work. A freight slowdown can also move both.
 
 ## Links
+- Interview: https://www.youtube.com/watch?v=A0BEbchF7Lw
+- The same interview at Fox Business: https://www.foxbusiness.com/video/6409797340112
 - Company release: https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea
 - One truck now, five planned; Aurora target: https://www.therundown.ai/news/kodiak-driverless-ikea-deliveries-fleet-growth
 - One truck; safety driver before: https://thetechlantis.com/news/kodiak-ikea-driverless-truck-dallas-houston

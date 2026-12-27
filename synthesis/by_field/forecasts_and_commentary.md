@@ -66,9 +66,9 @@ A one-hour mix of 17 clips from a paid group for business owners. The speakers a
 ## AI Trends 2027: What's next for AI agents (IBM Technology, December 2026), notes
 **Processed:** 2026-12-27
 
-Two IBM experts give eight guesses about AI in 2027. The main one for work is that AI agents will finish long jobs without help. The review that we read mentions no guess about the number of jobs. IBM sells tools for AI agents. This is for discussion and is not evidence of job loss.
+Two IBM experts give eight guesses about AI in 2027. The main one for work is that AI agents will finish long tasks without help. They do not say that jobs will be lost, and they give no number of jobs. IBM sells tools for AI agents. This is for discussion and is not evidence of job loss.
 
-**Key Concepts:** IBM, Martin Keen, Aaron Baughman, AI agents, long-horizon agents, continual learning, AI-native, pair programming, 2027 forecast
+**Key Concepts:** IBM, Martin Keen, Aaron Baughman, AI agents, digital workers, long-horizon agents, continual learning, AI-native, pair programming, 2027 forecast
 
 ---
 
