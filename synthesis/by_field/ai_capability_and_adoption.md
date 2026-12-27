@@ -54,3 +54,12 @@ Anthropic interviewed people at 58 US companies that buy its AI. About two third
 
 ---
 
+## Kodiak AI starts driverless trucks on a Texas highway (Fox Business interview and company news, December 2026), notes
+**Processed:** 2026-12-27
+
+Kodiak AI now moves IKEA goods each day between Dallas and Houston with nobody in the cab. It is a very small start: reports say one to five trucks, and the US has about 2.2 million heavy-truck drivers. It shows that the technology works on one road. It does not show that drivers lost jobs.
+
+**Key Concepts:** Kodiak AI, Don Burnette, IKEA, Aurora, driverless trucks, truck drivers, Dallas, Houston, long-haul, transportation
+
+---
+

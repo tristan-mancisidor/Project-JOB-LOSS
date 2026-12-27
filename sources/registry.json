@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T04:11:18Z",
+  "last_updated": "2026-12-27T15:29:53Z",
   "documents": [
     {
       "file_id": "ac51de18-local",
@@ -949,6 +949,43 @@
       "source_url": "https://www.youtube.com/watch?v=NQALp0pTlSY",
       "source_kind": "analyst_notes",
       "evidence": "commentary"
+    },
+    {
+      "file_id": "2394967a-local",
+      "file_name": "Kodiak AI starts driverless trucks on a Texas highway (Fox Business interview and company news, December 2026), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-27T15:29:53Z",
+      "last_processed": "2026-12-27T15:29:53Z",
+      "status": "processed",
+      "corpus_path": "corpus/kodiak-ai-starts-driverless-trucks-on-a-texas-highway-fox-business-interview-and--2394967a.md",
+      "synthesis_path": [
+        "synthesis/by_field/ai_capability_and_adoption.md",
+        "synthesis/by_field/occupations_and_exposure.md",
+        "synthesis/by_field/new_jobs_and_counterevidence.md"
+      ],
+      "fields": [
+        "ai_capability_and_adoption",
+        "occupations_and_exposure",
+        "new_jobs_and_counterevidence"
+      ],
+      "summary": "Kodiak AI now moves IKEA goods each day between Dallas and Houston with nobody in the cab. It is a very small start: reports say one to five trucks, and the US has about 2.2 million heavy-truck drivers. It shows that the technology works on one road. It does not show that drivers lost jobs.",
+      "key_concepts": [
+        "Kodiak AI",
+        "Don Burnette",
+        "IKEA",
+        "Aurora",
+        "driverless trucks",
+        "truck drivers",
+        "Dallas",
+        "Houston",
+        "long-haul",
+        "transportation"
+      ],
+      "text_key": "876e3649743d41bc",
+      "published": "2026-12-16",
+      "source_url": "https://www.foxbusiness.com/video/6409797340112",
+      "source_kind": "analyst_notes",
+      "evidence": "employer_claim"
     }
   ]
 }
