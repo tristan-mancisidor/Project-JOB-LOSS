@@ -44,3 +44,11 @@ Reuters, Bloomberg, Financial Times, Washington Post, Associated Press, Fortune.
 | **@financial_freedom101** (YouTube) | Main guide for the monthly report. His whiteboard lists most of the month's numbers in one place | Evidence tag is `commentary`. Check each number at its main source. To read a video, open it in the Claude browser on the Mac and use "Show transcript". Store notes, not the transcript |
 | Stratagem (YouTube) | First jobs in finance | Second-hand numbers |
 | Emad Mostaque | Forecasts | Forecasts only. Log each date and check it later |
+
+## Forecast tracker (for discussion; it never decides the verdict)
+These are guesses about the future, not data. When the check date comes, write what happened.
+
+| Who | Said on | The guess | Check on | What would show it | Result |
+|---|---|---|---|---|---|
+| IBM Technology ([video](https://www.youtube.com/watch?v=2esNdX4-djY)) | 2026-12-21 | 2027 is the year of AI agents that finish long tasks | End of 2027 | Independent tests of long tasks, and companies that use such agents each day | Open |
+| IBM Technology (same video) | 2026-12-21 | People work side by side with AI in more jobs, such as video editing | End of 2027 | Surveys of how workers use AI, outside coding | Open |
