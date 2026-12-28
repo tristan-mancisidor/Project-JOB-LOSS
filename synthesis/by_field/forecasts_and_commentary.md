@@ -81,3 +81,12 @@ Large employers expect 217 million new jobs and 128 million lost jobs in the wor
 
 ---
 
+## Why AI agents aren't always cheaper than employees (CNBC International, December 2026), notes
+**Processed:** 2026-12-28
+
+A CNBC video asks if an AI agent costs less than a worker. Its answer: for some routine tasks yes, for a whole job often no. One software company cut staff to save money with AI, then hired one person back. The video has no new count of lost jobs.
+
+**Key Concepts:** CNBC International, AI agents, cost per task, inference cost, Syndio, Maria Colacurcio, rehiring, Optegra, Gartner, Forrester, CFO, return on investment, J curve
+
+---
+

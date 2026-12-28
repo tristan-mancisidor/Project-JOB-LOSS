@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T22:03:42Z",
+  "last_updated": "2026-12-28T17:04:21Z",
   "documents": [
     {
       "file_id": "ac51de18-local",
@@ -1060,6 +1060,48 @@
       "source_url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027/2-jobs-outlook",
       "source_kind": "analyst_notes",
       "evidence": "forecast"
+    },
+    {
+      "file_id": "61b2fcac-local",
+      "file_name": "Why AI agents aren't always cheaper than employees (CNBC International, December 2026), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-28T17:04:21Z",
+      "last_processed": "2026-12-28T17:04:21Z",
+      "status": "processed",
+      "corpus_path": "corpus/why-ai-agents-aren-t-always-cheaper-than-employees-cnbc-international-december-2--61b2fcac.md",
+      "synthesis_path": [
+        "synthesis/by_field/new_jobs_and_counterevidence.md",
+        "synthesis/by_field/ai_layoffs.md",
+        "synthesis/by_field/ai_capability_and_adoption.md",
+        "synthesis/by_field/forecasts_and_commentary.md"
+      ],
+      "fields": [
+        "new_jobs_and_counterevidence",
+        "ai_layoffs",
+        "ai_capability_and_adoption",
+        "forecasts_and_commentary"
+      ],
+      "summary": "A CNBC video asks if an AI agent costs less than a worker. Its answer: for some routine tasks yes, for a whole job often no. One software company cut staff to save money with AI, then hired one person back. The video has no new count of lost jobs.",
+      "key_concepts": [
+        "CNBC International",
+        "AI agents",
+        "cost per task",
+        "inference cost",
+        "Syndio",
+        "Maria Colacurcio",
+        "rehiring",
+        "Optegra",
+        "Gartner",
+        "Forrester",
+        "CFO",
+        "return on investment",
+        "J curve"
+      ],
+      "text_key": "5dabc8a6adaad3cf",
+      "published": "2026-12-28",
+      "source_url": "https://www.youtube.com/watch?v=iBdAvyDUoq8",
+      "source_kind": "analyst_notes",
+      "evidence": "commentary"
     }
   ]
 }
