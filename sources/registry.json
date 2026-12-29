@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T03:53:18Z",
+  "last_updated": "2026-12-29T18:07:55Z",
   "documents": [
     {
       "file_id": "ac51de18-local",
@@ -1174,6 +1174,48 @@
       "text_key": "d66674e5ca2c41f6",
       "published": "2026-12-28",
       "source_url": "https://longbridge.com/en/news/309924575",
+      "source_kind": "analyst_notes",
+      "evidence": "commentary"
+    },
+    {
+      "file_id": "6fc3993b-local",
+      "file_name": "Data Job Market in 2027 (Alex The Analyst, December 2026), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-29T18:07:55Z",
+      "last_processed": "2026-12-29T18:07:55Z",
+      "status": "processed",
+      "corpus_path": "corpus/data-job-market-in-2027-alex-the-analyst-december-2026-notes--6fc3993b.md",
+      "synthesis_path": [
+        "synthesis/by_field/entry_level_hiring.md",
+        "synthesis/by_field/labor_market_data.md",
+        "synthesis/by_field/occupations_and_exposure.md",
+        "synthesis/by_field/new_jobs_and_counterevidence.md"
+      ],
+      "fields": [
+        "entry_level_hiring",
+        "labor_market_data",
+        "occupations_and_exposure",
+        "new_jobs_and_counterevidence"
+      ],
+      "summary": "A YouTube teacher looks at US job ads for data work. Ads are 38% below the level before the pandemic, but a little above the low of January 2026. He counts 10% of ads for beginners and over 47% for senior people. We confirmed the first two numbers in Indeed's open data, but not the beginner count.",
+      "key_concepts": [
+        "Alex The Analyst",
+        "data analyst",
+        "data engineer",
+        "data scientist",
+        "Indeed Hiring Lab",
+        "Glassdoor",
+        "job postings index",
+        "entry level",
+        "senior roles",
+        "remote work",
+        "AI skills",
+        "SQL",
+        "software development"
+      ],
+      "text_key": "13d049763c00f923",
+      "published": "2026-12-29",
+      "source_url": "https://www.youtube.com/watch?v=t_szqQ16-L8",
       "source_kind": "analyst_notes",
       "evidence": "commentary"
     }

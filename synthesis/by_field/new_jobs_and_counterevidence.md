@@ -126,3 +126,12 @@ The Wall Street Journal looks back at AI and jobs in 2026. Tech companies hire f
 
 ---
 
+## Data Job Market in 2027 (Alex The Analyst, December 2026), notes
+**Processed:** 2026-12-29
+
+A YouTube teacher looks at US job ads for data work. Ads are 38% below the level before the pandemic, but a little above the low of January 2026. He counts 10% of ads for beginners and over 47% for senior people. We confirmed the first two numbers in Indeed's open data, but not the beginner count.
+
+**Key Concepts:** Alex The Analyst, data analyst, data engineer, data scientist, Indeed Hiring Lab, Glassdoor, job postings index, entry level, senior roles, remote work, AI skills, SQL, software development
+
+---
+
