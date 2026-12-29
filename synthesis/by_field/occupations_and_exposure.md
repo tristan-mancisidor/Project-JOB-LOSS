@@ -99,3 +99,21 @@ Large employers expect 217 million new jobs and 128 million lost jobs in the wor
 
 ---
 
+## How Does AI Change Labor Demand? Evidence from 41 Countries (Chandar, Stanford, and Klein Teeselink, King's College London), notes
+**Processed:** 2026-12-29
+
+At foreign branches of companies that took up AI, senior jobs grew about 6.7% more than at similar branches. Junior jobs were 2.5% lower, but that is not a clear change. So the junior share fell mostly because senior jobs grew.
+
+**Key Concepts:** Bharat Chandar, Bouke Klein Teeselink, junior share, senior employment, multinational companies, Revelio Labs, 41 countries
+
+---
+
+## AI's Impact on Jobs Is Becoming Clearer (Wall Street Journal, December 2026), notes
+**Processed:** 2026-12-29
+
+The Wall Street Journal looks back at AI and jobs in 2026. Tech companies hire far fewer junior programmers, and senior hiring holds. Building data centers helped nonresidential construction gain about 111,000 jobs. The article collects older studies and data, so it is not new proof of wide job loss.
+
+**Key Concepts:** Wall Street Journal, Justin Lahart, junior programmers, senior workers, data center construction, nonresidential construction, Lindsey Raymond, Eleanor Dillon, Guy Berger, Epoch AI, job applications
+
+---
+

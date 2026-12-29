@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T17:04:21Z",
+  "last_updated": "2026-12-29T03:53:18Z",
   "documents": [
     {
       "file_id": "ac51de18-local",
@@ -1100,6 +1100,80 @@
       "text_key": "5dabc8a6adaad3cf",
       "published": "2026-12-28",
       "source_url": "https://www.youtube.com/watch?v=iBdAvyDUoq8",
+      "source_kind": "analyst_notes",
+      "evidence": "commentary"
+    },
+    {
+      "file_id": "53024d45-local",
+      "file_name": "How Does AI Change Labor Demand? Evidence from 41 Countries (Chandar, Stanford, and Klein Teeselink, King's College London), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-29T03:53:18Z",
+      "last_processed": "2026-12-29T03:53:18Z",
+      "status": "processed",
+      "corpus_path": "corpus/how-does-ai-change-labor-demand-evidence-from-41-countries-chandar-stanford-and--53024d45.md",
+      "synthesis_path": [
+        "synthesis/by_field/entry_level_hiring.md",
+        "synthesis/by_field/new_jobs_and_counterevidence.md",
+        "synthesis/by_field/occupations_and_exposure.md"
+      ],
+      "fields": [
+        "entry_level_hiring",
+        "new_jobs_and_counterevidence",
+        "occupations_and_exposure"
+      ],
+      "summary": "At foreign branches of companies that took up AI, senior jobs grew about 6.7% more than at similar branches. Junior jobs were 2.5% lower, but that is not a clear change. So the junior share fell mostly because senior jobs grew.",
+      "key_concepts": [
+        "Bharat Chandar",
+        "Bouke Klein Teeselink",
+        "junior share",
+        "senior employment",
+        "multinational companies",
+        "Revelio Labs",
+        "41 countries"
+      ],
+      "text_key": "8f54792ec9b3856e",
+      "published": "2026-11-05",
+      "source_url": "https://digitaleconomy.stanford.edu/publication/how-does-ai-change-labor-demand",
+      "source_kind": "analyst_notes",
+      "evidence": "study"
+    },
+    {
+      "file_id": "882a22cd-local",
+      "file_name": "AI's Impact on Jobs Is Becoming Clearer (Wall Street Journal, December 2026), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-29T03:53:18Z",
+      "last_processed": "2026-12-29T03:53:18Z",
+      "status": "processed",
+      "corpus_path": "corpus/ai-s-impact-on-jobs-is-becoming-clearer-wall-street-journal-december-2026-notes--882a22cd.md",
+      "synthesis_path": [
+        "synthesis/by_field/entry_level_hiring.md",
+        "synthesis/by_field/new_jobs_and_counterevidence.md",
+        "synthesis/by_field/occupations_and_exposure.md",
+        "synthesis/by_field/labor_market_data.md"
+      ],
+      "fields": [
+        "entry_level_hiring",
+        "new_jobs_and_counterevidence",
+        "occupations_and_exposure",
+        "labor_market_data"
+      ],
+      "summary": "The Wall Street Journal looks back at AI and jobs in 2026. Tech companies hire far fewer junior programmers, and senior hiring holds. Building data centers helped nonresidential construction gain about 111,000 jobs. The article collects older studies and data, so it is not new proof of wide job loss.",
+      "key_concepts": [
+        "Wall Street Journal",
+        "Justin Lahart",
+        "junior programmers",
+        "senior workers",
+        "data center construction",
+        "nonresidential construction",
+        "Lindsey Raymond",
+        "Eleanor Dillon",
+        "Guy Berger",
+        "Epoch AI",
+        "job applications"
+      ],
+      "text_key": "d66674e5ca2c41f6",
+      "published": "2026-12-28",
+      "source_url": "https://longbridge.com/en/news/309924575",
       "source_kind": "analyst_notes",
       "evidence": "commentary"
     }

@@ -54,3 +54,12 @@ Verdict for December 2026: SLOW. AI closes the door for beginners more than it t
 
 ---
 
+## AI's Impact on Jobs Is Becoming Clearer (Wall Street Journal, December 2026), notes
+**Processed:** 2026-12-29
+
+The Wall Street Journal looks back at AI and jobs in 2026. Tech companies hire far fewer junior programmers, and senior hiring holds. Building data centers helped nonresidential construction gain about 111,000 jobs. The article collects older studies and data, so it is not new proof of wide job loss.
+
+**Key Concepts:** Wall Street Journal, Justin Lahart, junior programmers, senior workers, data center construction, nonresidential construction, Lindsey Raymond, Eleanor Dillon, Guy Berger, Epoch AI, job applications
+
+---
+
