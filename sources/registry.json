@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T22:20:37Z",
+  "last_updated": "2026-12-30T22:20:55Z",
   "documents": [
     {
       "file_id": "ac51de18-local",
@@ -1323,6 +1323,41 @@
       "text_key": "b221a2206aa2ef5f",
       "published": "2026-12-30",
       "source_url": "https://www.youtube.com/watch?v=OwKZ_Um863k",
+      "source_kind": "analyst_notes",
+      "evidence": "commentary"
+    },
+    {
+      "file_id": "be4fa2b7-local",
+      "file_name": "Federal Reserve minutes of the December 8-9, 2026 meeting, the jobs and AI part, notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-30T22:20:29Z",
+      "last_processed": "2026-12-30T22:20:55Z",
+      "status": "processed",
+      "corpus_path": "corpus/federal-reserve-minutes-of-the-december-8-9-2026-meeting-the-jobs-and-ai-part-no--be4fa2b7.md",
+      "synthesis_path": [
+        "synthesis/by_field/labor_market_data.md",
+        "synthesis/by_field/forecasts_and_commentary.md",
+        "synthesis/by_field/macro_economy.md"
+      ],
+      "fields": [
+        "labor_market_data",
+        "forecasts_and_commentary",
+        "macro_economy"
+      ],
+      "summary": "Fed officials name job loss from AI as a possible risk, not as something they see now. They call the job market stable, with 4.0% unemployment in November 2026, but with few hires and few layoffs.",
+      "key_concepts": [
+        "Federal Reserve",
+        "FOMC minutes",
+        "labor displacement by AI",
+        "unemployment",
+        "payrolls",
+        "low hiring",
+        "low layoffs",
+        "interest rates"
+      ],
+      "text_key": "f4b5996f8191436b",
+      "published": "2026-12-30",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
       "source_kind": "analyst_notes",
       "evidence": "commentary"
     }

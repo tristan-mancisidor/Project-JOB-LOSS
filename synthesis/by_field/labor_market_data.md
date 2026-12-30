@@ -72,3 +72,12 @@ A YouTube teacher looks at US job ads for data work. Ads are 38% below the level
 
 ---
 
+## Federal Reserve minutes of the December 8-9, 2026 meeting, the jobs and AI part, notes
+**Processed:** 2026-12-30
+
+Fed officials name job loss from AI as a possible risk, not as something they see now. They call the job market stable, with 4.0% unemployment in November 2026, but with few hires and few layoffs.
+
+**Key Concepts:** Federal Reserve, FOMC minutes, labor displacement by AI, unemployment, payrolls, low hiring, low layoffs, interest rates
+
+---
+
