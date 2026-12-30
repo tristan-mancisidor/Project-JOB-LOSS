@@ -126,3 +126,12 @@ A YouTube teacher looks at US job ads for data work. Ads are 38% below the level
 
 ---
 
+## The Future of Blue Collar Jobs in a Post AI World (Def Lyfe, December 2026), notes
+**Processed:** 2026-12-30
+
+A YouTube speaker says that AI makes a boom in the trades, because data centers need electricians and builders. The need for electricians is real. But most of the 1.7 million yearly openings that he gives to AI replace people who leave, and the 300,000 electricians figure is a Microsoft estimate for all new power demand.
+
+**Key Concepts:** Def Lyfe, blue-collar work, skilled trades, electricians, plumbers, data center construction, World Economic Forum, Brad Smith, Microsoft, job openings, replacement openings, apprenticeship
+
+---
+

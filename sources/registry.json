@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T17:46:53Z",
+  "last_updated": "2026-12-30T19:38:59Z",
   "documents": [
     {
       "file_id": "ac51de18-local",
@@ -1249,6 +1249,45 @@
       "source_url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
       "source_kind": "analyst_notes",
       "evidence": "study"
+    },
+    {
+      "file_id": "fe2dce9b-local",
+      "file_name": "The Future of Blue Collar Jobs in a Post AI World (Def Lyfe, December 2026), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-30T19:38:59Z",
+      "last_processed": "2026-12-30T19:38:59Z",
+      "status": "processed",
+      "corpus_path": "corpus/the-future-of-blue-collar-jobs-in-a-post-ai-world-def-lyfe-december-2026-notes--fe2dce9b.md",
+      "synthesis_path": [
+        "synthesis/by_field/forecasts_and_commentary.md",
+        "synthesis/by_field/new_jobs_and_counterevidence.md",
+        "synthesis/by_field/occupations_and_exposure.md"
+      ],
+      "fields": [
+        "forecasts_and_commentary",
+        "new_jobs_and_counterevidence",
+        "occupations_and_exposure"
+      ],
+      "summary": "A YouTube speaker says that AI makes a boom in the trades, because data centers need electricians and builders. The need for electricians is real. But most of the 1.7 million yearly openings that he gives to AI replace people who leave, and the 300,000 electricians figure is a Microsoft estimate for all new power demand.",
+      "key_concepts": [
+        "Def Lyfe",
+        "blue-collar work",
+        "skilled trades",
+        "electricians",
+        "plumbers",
+        "data center construction",
+        "World Economic Forum",
+        "Brad Smith",
+        "Microsoft",
+        "job openings",
+        "replacement openings",
+        "apprenticeship"
+      ],
+      "text_key": "740fc3f7e396124e",
+      "published": "2026-12-29",
+      "source_url": "https://www.youtube.com/watch?v=ezT5ioXIBJw",
+      "source_kind": "analyst_notes",
+      "evidence": "commentary"
     }
   ]
 }
