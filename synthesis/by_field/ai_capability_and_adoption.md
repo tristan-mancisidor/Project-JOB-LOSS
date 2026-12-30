@@ -90,3 +90,12 @@ METR tests AI skill, not jobs. Its best estimate is that the top public AI model
 
 ---
 
+## How AI broke the job search (Christophe, Tunnel Vision, December 2026), notes
+**Processed:** 2026-12-30
+
+A journalist shows how companies use AI to choose who gets a job. It is about how people are hired, not about jobs that AI removes. Its strongest study is real, but the study is about computer games used as tests, with data from 2018 to 2022. The same study found that people who apply widely are almost never refused everywhere.
+
+**Key Concepts:** AI hiring tools, AI interviews, resume screening, HireVue, pymetrics, Workday, Eightfold, algorithmic monoculture, hiring bias, job search
+
+---
+

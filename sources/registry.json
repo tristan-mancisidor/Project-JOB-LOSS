@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T19:38:59Z",
+  "last_updated": "2026-12-30T22:20:37Z",
   "documents": [
     {
       "file_id": "ac51de18-local",
@@ -1286,6 +1286,43 @@
       "text_key": "740fc3f7e396124e",
       "published": "2026-12-29",
       "source_url": "https://www.youtube.com/watch?v=ezT5ioXIBJw",
+      "source_kind": "analyst_notes",
+      "evidence": "commentary"
+    },
+    {
+      "file_id": "e46e7d5d-local",
+      "file_name": "How AI broke the job search (Christophe, Tunnel Vision, December 2026), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-30T22:20:36Z",
+      "last_processed": "2026-12-30T22:20:37Z",
+      "status": "processed",
+      "corpus_path": "corpus/how-ai-broke-the-job-search-christophe-tunnel-vision-december-2026-notes--e46e7d5d.md",
+      "synthesis_path": [
+        "synthesis/by_field/ai_capability_and_adoption.md",
+        "synthesis/by_field/policy_and_law.md",
+        "synthesis/by_field/new_jobs_and_counterevidence.md"
+      ],
+      "fields": [
+        "ai_capability_and_adoption",
+        "policy_and_law",
+        "new_jobs_and_counterevidence"
+      ],
+      "summary": "A journalist shows how companies use AI to choose who gets a job. It is about how people are hired, not about jobs that AI removes. Its strongest study is real, but the study is about computer games used as tests, with data from 2018 to 2022. The same study found that people who apply widely are almost never refused everywhere.",
+      "key_concepts": [
+        "AI hiring tools",
+        "AI interviews",
+        "resume screening",
+        "HireVue",
+        "pymetrics",
+        "Workday",
+        "Eightfold",
+        "algorithmic monoculture",
+        "hiring bias",
+        "job search"
+      ],
+      "text_key": "b221a2206aa2ef5f",
+      "published": "2026-12-30",
+      "source_url": "https://www.youtube.com/watch?v=OwKZ_Um863k",
       "source_kind": "analyst_notes",
       "evidence": "commentary"
     }
