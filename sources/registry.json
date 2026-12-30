@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T18:07:55Z",
+  "last_updated": "2026-12-30T17:46:53Z",
   "documents": [
     {
       "file_id": "ac51de18-local",
@@ -1218,6 +1218,37 @@
       "source_url": "https://www.youtube.com/watch?v=t_szqQ16-L8",
       "source_kind": "analyst_notes",
       "evidence": "commentary"
+    },
+    {
+      "file_id": "afbc4629-local",
+      "file_name": "How long a task can AI finish? METR capability update, November 2026, notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-30T17:46:53Z",
+      "last_processed": "2026-12-30T17:46:53Z",
+      "status": "processed",
+      "corpus_path": "corpus/how-long-a-task-can-ai-finish-metr-capability-update-november-2026-notes--afbc4629.md",
+      "synthesis_path": [
+        "synthesis/by_field/ai_capability_and_adoption.md"
+      ],
+      "fields": [
+        "ai_capability_and_adoption"
+      ],
+      "summary": "METR tests AI skill, not jobs. Its best estimate is that the top public AI models finish tasks that take a skilled person about 40 hours, half of the time. The true value can be far lower or far higher. The length doubles about every 3.6 months. This does not show that a job was lost, and it does not change the verdict.",
+      "key_concepts": [
+        "METR",
+        "time horizon",
+        "AI agents",
+        "long-running agents",
+        "task length",
+        "GPT-6 Astra",
+        "Opus 5.5",
+        "watch number"
+      ],
+      "text_key": "0472a43ae043d989",
+      "published": "2026-11-20",
+      "source_url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "source_kind": "analyst_notes",
+      "evidence": "study"
     }
   ]
 }

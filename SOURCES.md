@@ -26,6 +26,16 @@ and the normal business cycle move them too. Always write the other possible cau
 Ripples with no good number yet: fewer beginners who become experts, a career that loses its
 value, and lost health cover. Do not invent a number for them.
 
+## AI skill (watch only; it never decides the verdict)
+METR does not count jobs. It tests how long a task can be, in hours of skilled human work,
+before AI fails half of the time. It can be an early sign, but **it does not prove job loss**.
+
+| Number to watch | How often | Start value | Where |
+|---|---|---|---|
+| `ai_task_length_hours` | A few times a year | About 40 hours in Nov 2026 (likely range 13 to 2,645). Doubles about every 3.6 months | https://metr.org/blog/2026-11-20-q4-2026-capability-update/ |
+
+Always write the range next to the number. If METR changes its tests, use a new number name.
+
 ## Major news outlets (look each month)
 Look for new stories on AI and jobs in these: Wall Street Journal, New York Times,
 Reuters, Bloomberg, Financial Times, Washington Post, Associated Press, Fortune.

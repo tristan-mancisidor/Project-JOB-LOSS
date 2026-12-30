@@ -81,3 +81,12 @@ A CNBC video asks if an AI agent costs less than a worker. Its answer: for some 
 
 ---
 
+## How long a task can AI finish? METR capability update, November 2026, notes
+**Processed:** 2026-12-30
+
+METR tests AI skill, not jobs. Its best estimate is that the top public AI models finish tasks that take a skilled person about 40 hours, half of the time. The true value can be far lower or far higher. The length doubles about every 3.6 months. This does not show that a job was lost, and it does not change the verdict.
+
+**Key Concepts:** METR, time horizon, AI agents, long-running agents, task length, GPT-6 Astra, Opus 5.5, watch number
+
+---
+
