@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T22:20:55Z",
+  "last_updated": "2026-12-31T02:29:29Z",
   "documents": [
     {
       "file_id": "ac51de18-local",
@@ -1360,6 +1360,43 @@
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
       "source_kind": "analyst_notes",
       "evidence": "commentary"
+    },
+    {
+      "file_id": "fda6092d-local",
+      "file_name": "Math major explains why AI will obliterate the job market in 2027 (Connor Flannery, December 2026), notes",
+      "mime_type": "text/markdown",
+      "last_modified": "2026-12-31T02:29:29Z",
+      "last_processed": "2026-12-31T02:29:29Z",
+      "status": "processed",
+      "corpus_path": "corpus/math-major-explains-why-ai-will-obliterate-the-job-market-in-2027-connor-flanner--fda6092d.md",
+      "synthesis_path": [
+        "synthesis/by_field/forecasts_and_commentary.md",
+        "synthesis/by_field/entry_level_hiring.md",
+        "synthesis/by_field/ai_capability_and_adoption.md"
+      ],
+      "fields": [
+        "forecasts_and_commentary",
+        "entry_level_hiring",
+        "ai_capability_and_adoption"
+      ],
+      "summary": "A YouTube speaker predicts that AI job loss starts to show in the job reports during 2027. He gives reasons, not data. His first claim is wrong: the US unemployment rate does count people who look for a first job. No measured number in the video supports the word \"obliterate\".",
+      "key_concepts": [
+        "Connor Flannery",
+        "ConnorPugs",
+        "unemployment rate",
+        "new entrants",
+        "AI agents",
+        "token cost",
+        "price of labor",
+        "superintelligence",
+        "consulting fees",
+        "KPMG"
+      ],
+      "text_key": "b7d8c4b582d63404",
+      "published": "2026-12-28",
+      "source_url": "https://www.youtube.com/watch?v=noCAAWUAWHg",
+      "source_kind": "analyst_notes",
+      "evidence": "forecast"
     }
   ]
 }

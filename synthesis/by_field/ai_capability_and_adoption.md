@@ -99,3 +99,12 @@ A journalist shows how companies use AI to choose who gets a job. It is about ho
 
 ---
 
+## Math major explains why AI will obliterate the job market in 2027 (Connor Flannery, December 2026), notes
+**Processed:** 2026-12-31
+
+A YouTube speaker predicts that AI job loss starts to show in the job reports during 2027. He gives reasons, not data. His first claim is wrong: the US unemployment rate does count people who look for a first job. No measured number in the video supports the word "obliterate".
+
+**Key Concepts:** Connor Flannery, ConnorPugs, unemployment rate, new entrants, AI agents, token cost, price of labor, superintelligence, consulting fees, KPMG
+
+---
+
