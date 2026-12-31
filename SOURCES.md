@@ -55,6 +55,25 @@ Reuters, Bloomberg, Financial Times, Washington Post, Associated Press, Fortune.
 | Stratagem (YouTube) | First jobs in finance | Second-hand numbers |
 | Emad Mostaque | Forecasts | Forecasts only. Log each date and check it later |
 
+## How people feel (polls; they never decide the verdict)
+A poll shows what people think or fear. **It does not show that AI took a job.** Fear can go up
+when no jobs go away, and jobs can go away when nobody worries. Look for new polls each month.
+Compare a number only with the same question from the same group. Views and likes on a video are
+not a poll.
+
+| Question | Who was asked | Newest | Before | How often | Where |
+|---|---|---|---|---|---|
+| Will AI lead to fewer jobs in the US in the next 20 years? | US adults (Pew) | 71% say fewer, June 2026 | 64% in 2024 | No fixed time | https://www.pewresearch.org/short-reads/2026/08/18/young-adults-in-the-us-are-increasingly-wary-of-ai-concerned-it-will-take-jobs/ |
+| Same question, ages 18 to 29 | US adults (Pew) | 73% say fewer, June 2026 | 61% in 2024 | No fixed time | Same page |
+| Will AI have a bad effect on how people do their jobs in the next 20 years? | US adults (Pew) | 44% say bad, October 2026 | 36% in August 2024 | No fixed time | https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/PI_2026.12.09_AI-Attitudes_REPORT.pdf |
+| Do you worry that technology makes **your own** job obsolete (no longer needed)? | US workers (Gallup) | 27% worry, August 2026 | 20% in 2025, 13% in 2017 | Most years, August | https://news.gallup.com/file/poll/714386/20260914JobWorries.pdf |
+| Is AI that replaces jobs a serious threat to your money safety? | US ages 18 to 29 (Harvard) | 64% say yes, fall 2026 | No earlier number for this question on the page | Twice a year, but the questions change | https://iop.harvard.edu/youth-poll/53rd-edition-fall-2026 |
+| What is the chance that you lose your job in the next 12 months? (average answer; not about AI) | US households (New York Fed) | 15.4%, November 2026 | 13.8% in November 2025 | Monthly | https://www.newyorkfed.org/newsevents/news/research/2026/20261207 |
+
+What the start values say (read on 2026-12-30): most people expect AI to cut jobs, but only about
+one worker in four worries about their own job. Both numbers went up. The Gallup number comes from
+only 507 workers, so it can be wrong by up to 6 points each way.
+
 ## Forecast tracker (for discussion; it never decides the verdict)
 These are guesses about the future, not data. When the check date comes, write what happened.
 
